@@ -1,0 +1,1362 @@
+NIGHT DELIVERY   /   Roblox Studio   /   ПК   ·   Сменщик
+
+Локальные проверки игровой сборки и проб встреч. В архивном разделе в конце файла сохранены результаты предыдущего этапа разработки.
+В журнале маршрутов D означает оплату, clues — маску улик. Значение 7 соответствует всем трём документам.
+Прогоны finalrun и gearweek ускорены, окончание _realtime означает обычную скорость. В строках parts- используется встроенная модель из деталей.
+Пики поворота камеры в журнале маршрута измеряются между кадрами, включая взгляд назад по Q и постановочные развороты. В viewpoint измеряется также крен.
+
+=== Основная игра · заказ № 01 ===
+
+NightDelivery.rbxlx   /   Мира, 11   /   заказ № 01
+Проверка с клавиатуры и мышью в Studio. До пуска мотора W удерживалась примерно 1,2 секунды. В этот же промежуток нажата T.
+SMS01   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Забери коробку у заднего бампера | 0 ₽ | 100% | 100% | ЭКСПРЕСС 23:17 / №01 Мира, 11 / кв. 2 | Забери коробку из багажника. Первый дом слева. На домофоне набери 2 и нажми вызов. В лифте тебе на первый. Посылку оставь у двери. Получишь 300 ₽. | [ M ] Закрыть сообщение
+box   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Садись за руль | 0 ₽ | 100% | 100% | Дом 11 33 м ↑ | [ E ] Сесть за руль
+ignition   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | К дому 11 / Мира | 0 ₽ | 100% | 100% | N | 0 км/ч | ФАРЫ | Дом 11 29 м ↑ | [ E ] Выйти из машины
+   Car XZ 0.00 0.00   heading vector 0.00 -1.00   camera XYZ -1.43 4.27 0.55   FogEnd 151.0
+stop11   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Выйди с коробкой у дома 11 | 0 ₽ | 97% | 100% | N | 0 км/ч | ФАРЫ | Дом 11 15 м ← | [ E ] Выйти из машины
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ -1.43 4.27 -85.77   FogEnd 157.5
+yard11   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Отнеси коробку в подъезд | 0 ₽ | 97% | 100% | Дом 11 13 м ← | [ E ] Сесть за руль
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ -5.70 5.10 -86.32   FogEnd 151.6
+door11   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Отнеси коробку в подъезд | 0 ₽ | 97% | 100% | Дом 11 1 м ↑ | [ E ] Домофон / Мира, 11 / кв. 2
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ -42.05 5.10 -85.66   FogEnd 145.1
+dial2   Мышь или цифры Набор E или Enter Вызов Backspace Стереть M Отойти P Пауза | Квартира 2
+gate2   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Заходи через открытую дверь | 0 ₽ | 97% | 100% | Дом 11 1 м ↑ | Зайди в подъезд через открытую дверь
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ -42.05 5.10 -85.66   FogEnd 146.9
+lift11   ЛКМ или цифры Этаж 0 Во двор M Отойти P Пауза | Квартира 2, этаж 1.
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ -70.28 4.93 -88.61   FogEnd 239.0
+landing11   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Выйди на площадку к квартире 2 | 0 ₽ | 97% | 100% | ЭТАЖ 1 | Пройди через открытые двери
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ 14.30 205.10 2.00   FogEnd 239.0
+apartment2   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Найди дверь 2 на этаже 1 | 0 ₽ | 97% | 100% | ЭТАЖ 1 | [ E ] Оставить у квартиры 2
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ 2.28 205.10 -12.96   FogEnd 239.0
+paid2   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Вернись к лифту | 300 ₽ | 97% | 100% | ЭТАЖ 1 | Квартира 2 / заказ закрыт | Посылка оставлена / +300 ₽
+backLift   СМЕНА 01 / 07 • ЗАКАЗ 01 | Мира, 11 / кв. 2 | Вернись к лифту | 300 ₽ | 97% | 100% | ЭТАЖ 1 | [ E ] Вызвать лифт вниз
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ 2.28 205.10 2.04   FogEnd 239.0
+cab2   ЛКМ или цифры Этаж 0 Во двор M Отойти P Пауза | Во двор — кнопка «0».
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ 10.76 204.93 4.61   FogEnd 239.0
+order2   СМЕНА 01 / 07 • ЗАКАЗ 02 | Мира, 14 / кв. 15 | Вернись к машине за коробкой | 300 ₽ | 97% | 100% | ЭКСПРЕСС 01:38 / №02 Мира, 14 / кв. 15 | Дом справа, за качелями. Ключ под ковриком не трогай. Отказ без оплаты. После трёх адресов откроется касса. | [ M ] Закрыть сообщение
+   Car XZ 0.00 -86.32   heading vector 0.00 -1.00   camera XYZ -35.79 5.10 -86.00   FogEnd 147.4
+
+=== Основная игра · восстановление из журнала ===
+
+L / Enter / J   0200000030091093061074   СМЕНА 01 / 07 • ЗАКАЗ 03 | Котельная, 18 / кв. 27 | Забери коробку у заднего бампера | 600 ₽ | 91% | 93%   FogEnd 151.81
+L / KeypadEnter / J   3700001271944501254639   СМЕНА 03 / 07 • ЗАКАЗ 08 | Котельная, 19 / кв. 9 | Садись за руль. Коробка в салоне | 800 ₽ | 91% | 53%   FogEnd 98.86
+L / Enter / J   3900005112033000179860   СМЕНА 04 / 07 • ЗАКАЗ 10 | Северный пр., 20 / кв. 31 | Садись за руль. Коробка в салоне | 100 ₽ | 100% | 29%   FogEnd 146.33
+L / KeypadEnter / J   4500327678150701409529   СМЕНА 06 / 07 • ЗАКАЗ 16 | Мира, 11 / кв. 4 | Садись за руль. Коробка в салоне | 900 ₽ | 100% | 0% | КОФЕ / БЕГ +20%   FogEnd 104.56
+L / Enter / J   4701310718059802331171   СМЕНА 06 / 07 • ЗАКАЗ 18 | Котельная, 18 / кв. 28 | Садись за руль. Коробка в салоне | 1500 ₽ | 91% | 0% | КОФЕ / БЕГ +20%   FogEnd 96.87
+Дополнительная точка   0200000030091093060055   СМЕНА 01 / 07 • ЗАКАЗ 03 | Котельная, 18 / кв. 27 | Забери коробку у заднего бампера | 600 ₽ | 91% | 93%
+Headlights   #3   Car XZ 0 0   Camera XYZ -1.43 4.27 0.55   yaw 0   FogEnd 153.23
+Headlights   #16   Car XZ 0 0   Camera XYZ -1.43 4.27 0.55   yaw 0   FogEnd 97.54
+
+=== Проба 14 · управление мышью и клавиатурой ===
+
+Smenchik.rbxlx   /   14   Чужой этаж
+Центр кнопки 5     Screen 868, 376   |   Viewport 868, 434.4290771484375, 4.0449981689453125
+После щелчка     Мышь 868, 434   |   Центр подсветки 868, 433.1396484375, 4.1469879150390625   |   Дисплей 5
+wrong    — —   |   Мышь или цифры Набор E или Enter Вызов Backspace Стереть M Отойти P Пауза | В сообщении указана квартира 27.
+admitted    ОТКР   |   СМЕНА 01 / 07 • ЗАКАЗ 03 | Котельная, 18 / кв. 27 | Заходи через открытую дверь | 600 ₽ | 100% | 100% | Дом 18 2 м ↑ | Зайди в подъезд через открытую дверь | Shift бег F фонарик G карта M сообщения J журнал R заново P пауза
+cab    0   |   ЛКМ или цифры Этаж 0 Во двор M Отойти P Пауза | Квартира 27, этаж 7.
+escape    7   |   СМЕНА 01 / 07 • ЗАКАЗ 03 | Котельная, 18 / кв. 27 | Выйди на площадку к квартире 27 | 600 ₽ | 100% | 100% | ЭТАЖ 7 | Пройди через открытые двери | WASD Ходьба E Панель Цифры Этаж 0 Во двор F Фонарик P Пауза
+death    4   |   СЕВЕРСК-17 / ЧУЖОЙ ЭТАЖ | Смена оборвалась | Ты не успел закрыть двери. Сменщик вошёл в лифт. Завершённые заказы и находки сохранены. Повтори доставку с контрольной точки. | E | С контрольной точки | M | В главное меню
+restart    СМЕНА 01 / 07 • ЗАКАЗ 03 | Котельная, 18 / кв. 27 | Отнеси коробку в подъезд | 600 ₽ | 100% | 100% | Дом 18 2 м ↑ | [ E ] Домофон / Котельная, 18 / кв. 27 | Shift бег F фонарик G карта M сообщения J журнал R заново P пауза
+
+=== driving ===
+
+15 Hz: 100 pairs in both directions of travel, both brake sets OK
+20 Hz: 100 pairs in both directions of travel, both brake sets OK
+30 Hz: 100 pairs in both directions of travel, both brake sets OK
+60 Hz: 100 pairs in both directions of travel, both brake sets OK
+120 Hz: 100 pairs in both directions of travel, both brake sets OK
+120 ms fixed: 100 pairs in both directions of travel, both brake sets OK
+Variable 16.7–120 ms: 100 pairs in both directions of travel, both brake sets OK
+2800 routes, 1176 reversals, 5264 waypoints, 1280847 steering frames, worst stop error 1.618 studs
+COMPLETE
+
+=== ignition ===
+
+Real W free at 2.05 game seconds, audio 2.049 s / 4.851 s
+Real S free at 2.07 game seconds, audio 1.987 s / 4.851 s
+10 held inputs. Both directions, no automatic turn, pause, exit, retry and menu OK
+COMPLETE
+
+=== Подход к панели до исправления ===
+
+18 Hz. Max 160.59 deg/frame, roll 35.833, travel 2.219. leave cab -180 tilt -1.23 travel
+30 Hz. Max 121.82 deg/frame, roll 36.079, travel 1.328. leave cab -180 tilt 1.26 travel
+60 Hz. Max 165.08 deg/frame, roll 36.096, travel 0.673. leave cab -180 tilt 1.26 travel
+120 Hz. Max 172.51 deg/frame, roll 36.096, travel 0.338. leave cab -180 tilt 1.26 travel
+660 turns, 33660 camera comparisons, 4 rates over limit
+
+=== panel ===
+
+18 Hz. Max 30.64 deg/frame, roll 0.000, travel 2.256. approach gate -180 tilt 1.26 leave
+30 Hz. Max 18.45 deg/frame, roll 0.000, travel 1.350. approach gate -180 tilt 1.26 leave
+60 Hz. Max 9.25 deg/frame, roll 0.000, travel 0.685. leave gate -180 tilt 1.26 leave
+120 Hz. Max 4.63 deg/frame, roll 0.000, travel 0.344. approach gate -180 tilt 1.26 leave
+660 turns, 35958 camera comparisons, 0 rates over limit
+COMPLETE
+
+=== Обратный путь · экран поражения до исправления ===
+
+Order 11. Zero charge, cancelled call, dark handoff, exit hint, fuse, lift, yard and order 12 OK
+Lost after paid #1. next order, 300 RUB, message Ты не успел закрыть двери. Сменщик вошёл в лифт. / Завершённые заказы и находки сохранены. Повтори доставку с контрольной точки.
+Lost after paid #3. cash desk, 900 RUB, message Ты не успел закрыть двери. Сменщик вошёл в лифт. / Завершённые заказы и находки сохранены. Повтори доставку с контрольной точки.
+
+=== lift ===
+
+Projected handset keys 0-9 and erase OK. Top bar 58 px
+Locked leaf, no empty call, unanswered breath, redial, hang-up, no charge OK
+Eight neighbouring entrances. Correct flat number at wrong building never unlocks the assigned door
+House 11 apt 2. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 14 apt 15. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 18 apt 27. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 12 apt 6. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 13 apt 17. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 16 apt 32. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 19 apt 9. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 20 apt 31. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 15 apt 34. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 11 apt 4. Physical keys, door, call, board, up, walk out, call down, yard OK
+40 diagonal jamb crossings at both lift thresholds OK
+Order 11. Zero charge, cancelled call, dark handoff, exit hint, fuse, lift, yard and order 12 OK
+Lost after paid #1. next order, 300 RUB, message Ты не успел вернуться в кабину. Сменщик догнал тебя на этаже. / Заказ закрыт. Деньги и находки сохранены. На складе тебя ждёт следующая посылка.
+Lost after paid #3. cash desk, 900 RUB, message Ты не успел закрыть двери. Сменщик вошёл в лифт. / Последний заказ смены закрыт. Деньги и находки сохранены. Продолжишь у кассы.
+Order 7. Trap clear of threshold, capture, second ride to ninth floor OK
+6 wrong-floor sequences. 18/30/60 Hz and both settings. Retreat behind closing doors, step out and back, lethal attack and restart OK
+Depot clear on startup and after reset. One shared lobby on the assigned doorway OK
+26337 simulation frames
+COMPLETE
+
+=== parts-lift ===
+
+Projected handset keys 0-9 and erase OK. Top bar 58 px
+Locked leaf, no empty call, unanswered breath, redial, hang-up, no charge OK
+Eight neighbouring entrances. Correct flat number at wrong building never unlocks the assigned door
+House 11 apt 2. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 14 apt 15. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 18 apt 27. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 12 apt 6. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 13 apt 17. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 16 apt 32. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 19 apt 9. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 20 apt 31. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 15 apt 34. Physical keys, door, call, board, up, walk out, call down, yard OK
+House 11 apt 4. Physical keys, door, call, board, up, walk out, call down, yard OK
+40 diagonal jamb crossings at both lift thresholds OK
+Order 11. Zero charge, cancelled call, dark handoff, exit hint, fuse, lift, yard and order 12 OK
+Lost after paid #1. next order, 300 RUB, message Ты не успел вернуться в кабину. Сменщик догнал тебя на этаже. / Заказ закрыт. Деньги и находки сохранены. На складе тебя ждёт следующая посылка.
+Lost after paid #3. cash desk, 900 RUB, message Ты не успел закрыть двери. Сменщик вошёл в лифт. / Последний заказ смены закрыт. Деньги и находки сохранены. Продолжишь у кассы.
+Order 7. Trap clear of threshold, capture, second ride to ninth floor OK
+6 wrong-floor sequences. 18/30/60 Hz and both settings. Retreat behind closing doors, step out and back, lethal attack and restart OK
+Depot clear on startup and after reset. One shared lobby on the assigned doorway OK
+26337 simulation frames
+COMPLETE
+
+=== floorlens ===
+
+Rider position 1 measured
+Rider position 2 measured
+Rider position 3 measured
+Rider position 4 measured
+Rider position 5 measured
+Rider position 6 measured
+Rider position 7 measured
+Rider position 8 measured
+Rider position 9 measured
+Jamb 0.13511, 0 intersections. case 2 motion false age 9.400 Arm1 -2.55488920211792, 3.3852152824401855, -0.7590123414993286
+Camera 0.27772, 0 intersections. case 4 motion true age 0.333 eye -2.160003662109375, 5.100006103515625, -0.8000030517578125
+Floor 0.00001, 0 intersections. case 9 motion true age 0.750 Boot1 1.6375929117202759, 0.000007718801498413086, 38.90279006958008
+Lens 0.16435, 0 intersections. case 2 motion true age 9.900 Little-1 -1.2375737428665161, 0.20153549313545227, -0.49914902448654175
+Ceiling 1.75065, 0 intersections. case 3 motion true age 9.467 Hood 0.06270572543144226, 7.609347343444824, -0.4802630841732025
+Lintel 1.17065, 0 intersections. case 3 motion true age 9.467 Hood 0.06270572543144226, 7.609347343444824, -0.4802630841732025
+18 encounters, 1293 poses, 7873124 vertices evaluated
+COMPLETE
+
+=== parts-floorlens ===
+
+Rider position 1 measured
+Rider position 2 measured
+Rider position 3 measured
+Rider position 4 measured
+Rider position 5 measured
+Rider position 6 measured
+Rider position 7 measured
+Rider position 8 measured
+Rider position 9 measured
+Jamb 0.14743, 0 intersections. case 2 motion false age 9.400 Arm1 -2.542571783065796, 3.3473892211914062, -0.8083066940307617
+Camera 0.27772, 0 intersections. case 4 motion true age 0.333 eye -2.160003662109375, 5.100006103515625, -0.8000030517578125
+Floor 0.00000, 0 intersections. case 8 motion true age 6.250 Boot-1 0.6030044555664062, 0.0000034570693969726562, 18.052682876586914
+Lens 0.16120, 0 intersections. case 2 motion true age 9.900 Little-1 -1.2552891969680786, 0.20078149437904358, -0.5020559430122375
+Ceiling 1.76631, 0 intersections. case 3 motion true age 9.467 Hood -0.003788137808442116, 7.593685150146484, -0.631757915019989
+Lintel 1.18631, 0 intersections. case 3 motion true age 9.467 Hood -0.003788137808442116, 7.593685150146484, -0.631757915019989
+18 encounters, 1293 poses, 12114954 vertices evaluated
+COMPLETE
+
+=== fog ===
+
+Title and street lighting reset OK
+Night 1. Depot 141 studs, bridge 151 studs
+Night 2. Depot 128 studs, bridge 137 studs
+Night 3. Depot 101 studs, bridge 108 studs
+Night 4. Depot 138 studs, bridge 148 studs
+Night 5. Depot 119 studs, bridge 127 studs
+Night 6. Depot 94 studs, bridge 101 studs
+Night 7. Depot 111 studs, bridge 111 studs
+4844 frames, visibility 87.4 to 158.5 studs. 114 persistent emitters. Moving 19, headlights 2, flashlight 2. Pause, reduced motion, indoor reset, night 7 OK
+COMPLETE
+
+=== Камера до исправления · 60 Гц ===
+
+False attacks: 1800 takes, max 179.90 deg/frame at 60 Hz. Over limit 238. lift x=0.00 side=-1 pitch=0.00 offset=8
+Chase reveal: 375 takes, max 158.88 deg/frame at 60 Hz. Over limit 16. #12 x=-4.12 offset=-10
+Capture: 225 takes, max 108.78 deg/frame at 60 Hz. Over limit 6. #12 x=-4.12 offset=-2
+114050 frame pairs
+
+=== viewpoint ===
+
+False attacks: 1800 takes, max 23.22 deg/frame at 60 Hz. Over limit 0. stairs x=4.14 side=-1 pitch=-1.23 offset=10
+Chase reveal: 1125 takes, max 21.15 deg/frame at 60 Hz. Over limit 0. #12 x=-4.12 offset=-12
+Capture: 225 takes, max 16.42 deg/frame at 60 Hz. Over limit 0. #12 x=-4.12 offset=-2
+183300 frame pairs
+COMPLETE
+
+=== roadside ===
+
+32 blade crossings at 18, 30, 60 and 90 Hz, both directions, both verges, both camera settings. On screen after H 0.62-0.72 s.
+16 drive-bys at top speed. Closest visible face to vehicle centre 16.28. No control changes.
+SMS, rear glance, pedestrian flashlight and menu cleanup OK.
+COMPLETE
+
+=== parts-roadside ===
+
+32 blade crossings at 18, 30, 60 and 90 Hz, both directions, both verges, both camera settings. On screen after H 0.62-0.72 s.
+16 drive-bys at top speed. Closest visible face to vehicle centre 16.28. No control changes.
+SMS, rear glance, pedestrian flashlight and menu cleanup OK.
+COMPLETE
+
+=== dress ===
+
+01 Заднее стекло OK
+02 В конце коридора OK
+03 Свет погас OK
+04 На краю зрения OK
+05 Чужая квартира OK
+06 Лифт OK
+07 Открытая дверь OK
+08 Следующий за мной OK
+09 Внизу лестницы OK
+10 Такая же коробка OK
+11 Уже доставлено OK
+12 Почерк на бланке OK
+13 В свете фар OK
+14 Чужой этаж OK
+COMPLETE 14 playable scenes, 1652 frames. Restart, pause, case selection and cleanup OK.
+
+=== parts-dress ===
+
+01 Заднее стекло OK
+02 В конце коридора OK
+03 Свет погас OK
+04 На краю зрения OK
+05 Чужая квартира OK
+06 Лифт OK
+07 Открытая дверь OK
+08 Следующий за мной OK
+09 Внизу лестницы OK
+10 Такая же коробка OK
+11 Уже доставлено OK
+12 Почерк на бланке OK
+13 В свете фар OK
+14 Чужой этаж OK
+COMPLETE 14 playable scenes, 1652 frames. Restart, pause, case selection and cleanup OK.
+
+=== encounters ===
+
+18 escapes. Q during sprint, zero charge, pause, controls, full and reduced motion
+One pre-armed flash, exact cost, visible recoil and recovery
+16 blocked reverse sprints during a flash. No camera or body crossing. Escape controls restored.
+8 captures. Grip camera clearance 1.21, pause, 4 real intercom and lift retries with/without organizer, no duplicate payment
+6 rear-window encounters in the parked car, departure and cleanup
+Crossing figure left the corridor
+COMPLETE
+
+=== parts-encounters ===
+
+18 escapes. Q during sprint, zero charge, pause, controls, full and reduced motion
+One pre-armed flash, exact cost, visible recoil and recovery
+16 blocked reverse sprints during a flash. No camera or body crossing. Escape controls restored.
+8 captures. Grip camera clearance 1.21, pause, 4 real intercom and lift retries with/without organizer, no duplicate payment
+6 rear-window encounters in the parked car, departure and cleanup
+Crossing figure left the corridor
+COMPLETE
+
+=== haunt ===
+
+24 scares, 6 variants, both camera settings; closest mask 1.56, max offset 1.19. No payment, input or pause regressions.
+36 shadows. Peripheral vision, phone, gaze, beam and cleanup OK.
+9.4 s SMS protected the silhouette, gaze near the eyes and normal timeout OK.
+Gaze sweeps by arrow key at 18, 20, 24, 30, 45, 60, 90, 120 and 144 Hz.
+Double turned without moving the parcel; looked away, courier hidden.
+Menu clears the scare and the light.
+COMPLETE
+
+=== sightings ===
+
+Rim 90/90, minimum centre above carpet 0.543
+Block 12 gaze OK, facade gap 1.254, sole 0.0000, claw 0.0082
+Block 13 gaze OK, facade gap 1.266, sole 0.0000, claw 0.0082
+Block 16 gaze OK, facade gap 1.307, sole 0.0000, claw 0.0082
+COMPLETE
+
+=== parts-sightings ===
+
+Rim 90/90, minimum centre above carpet 0.543
+Block 12 gaze OK, facade gap 1.273, sole 0.0000, claw 0.0044
+Block 13 gaze OK, facade gap 1.311, sole 0.0000, claw 0.0045
+Block 16 gaze OK, facade gap 1.344, sole 0.0000, claw 0.0044
+COMPLETE
+
+=== pane ===
+
+20 Hz, motion false, nearest left/right 0.0113, 0.0114. 1 impact(s).
+20 Hz, motion true, nearest left/right 0.0112, 0.0113. 1 impact(s).
+30 Hz, motion false, nearest left/right 0.0113, 0.0114. 1 impact(s).
+30 Hz, motion true, nearest left/right 0.0114, 0.0112. 1 impact(s).
+60 Hz, motion false, nearest left/right 0.0114, 0.0114. 1 impact(s).
+60 Hz, motion true, nearest left/right 0.0113, 0.0114. 1 impact(s).
+90 Hz, motion false, nearest left/right 0.0113, 0.0114. 1 impact(s).
+90 Hz, motion true, nearest left/right 0.0113, 0.0112. 1 impact(s).
+505 frames, 12 active parts. Minimum clearance above trunk 0.0341. Both departure directions clear.
+Claw traces follow the pane, freeze on pause, wash away and clear on exit.
+COMPLETE
+
+=== parts-pane ===
+
+20 Hz, motion false, nearest left/right 0.0076, 0.0076. 1 impact(s).
+20 Hz, motion true, nearest left/right 0.0074, 0.0076. 1 impact(s).
+30 Hz, motion false, nearest left/right 0.0076, 0.0077. 1 impact(s).
+30 Hz, motion true, nearest left/right 0.0076, 0.0074. 1 impact(s).
+60 Hz, motion false, nearest left/right 0.0077, 0.0075. 1 impact(s).
+60 Hz, motion true, nearest left/right 0.0076, 0.0076. 1 impact(s).
+90 Hz, motion false, nearest left/right 0.0074, 0.0077. 1 impact(s).
+90 Hz, motion true, nearest left/right 0.0076, 0.0074. 1 impact(s).
+505 frames, 1876 active parts. Minimum clearance above trunk 0.0211. Both departure directions clear.
+Claw traces follow the pane, freeze on pause, wash away and clear on exit.
+COMPLETE
+
+=== staging ===
+
+High detail: 27 coupled meshes, 2 eye glints, 58746 triangles
+Courier: 13 surfaces, 1015 triangles, 287 visible parts including the package
+14 takes: normal end, pause, skip, seat prop, driver clue, SMS and light restoration. Motion=true
+28 takes: normal end, pause, skip, seat prop, driver clue, SMS and light restoration. Motion=false
+COMPLETE
+
+=== poses ===
+
+COMPLETE 11 clips, 27 joints, 451545 bytes, 57 chunks
+
+=== Модели и клипы · contacts.py --parts ===
+
+27 meshes, 58746 triangles. Packed SHA256 4569d266881ff1ece024f4f27ce0eaa4abb808df22cb64c73e7e3271a4b5392c
+watch    132 poses. Lowest toe 0.00000, hand 0.01227
+window    75 poses. Lowest toe 0.00000, hand 0.00814
+lunge     50 poses. Lowest toe 0.00000, hand 0.03526
+run       43 poses. Lowest toe 0.00000, hand 0.01206
+flash     35 poses. Lowest toe 0.00000, hand 0.00801
+grab      44 poses. Lowest toe 0.00000, hand 0.12162
+glass     59 poses. Lowest toe 0.00000, hand 3.30291
+lift      20 poses. Lowest toe 0.00000, hand 2.80771
+stairs    20 poses. Lowest toe 0.00000, hand 0.98858
+parcel    20 poses. Lowest toe 0.00000, hand 1.60619
+paper     20 poses. Lowest toe 0.00000, hand 4.37616
+518 poses, maximum change of segment length 0.000123 studs
+Courier 14 joints, 2300 parts; 32 animation samples verified
+Visitor 27 joints, 6506 parts; 518 animation samples verified
+Fallback geometry with the ankle offset used by Motion.foot
+watch    132 poses. Lowest toe 0.00000, hand 0.00903
+window    75 poses. Lowest toe 0.00000, hand 0.00446
+lunge     50 poses. Lowest toe 0.00000, hand 0.03177
+run       43 poses. Lowest toe 0.00000, hand 0.00820
+flash     35 poses. Lowest toe 0.00000, hand 0.00378
+grab      44 poses. Lowest toe 0.00000, hand 0.11777
+glass     59 poses. Lowest toe 0.00000, hand 3.31020
+lift      20 poses. Lowest toe 0.00000, hand 2.80366
+stairs    20 poses. Lowest toe 0.00000, hand 0.98525
+parcel    20 poses. Lowest toe 0.00000, hand 1.60264
+paper     20 poses. Lowest toe 0.00000, hand 4.38084
+518 poses, maximum change of segment length 0.000123 studs
+
+=== mesh ===
+
+COMPLETE 3/6/4 size 1, 1, 0.20000000298023224 centre 0, 0.5, 0.30000001192092896
+
+=== branches ===
+
+Menus and bad code OK
+Full ending R and restoration OK
+21: Увольнение balance 5300
+Full ending B and restoration OK
+21: Конец смены balance 5300
+07: Успел к лифту. Ложные шаги стихнут через 20 секунд в стоящей машине.
+07: refusal and 20s recovery OK
+07: caught upstairs, box recovered at trunk, correct landing on retry OK
+COMPLETE
+Render 8361 frames / 148.9 s; 56.1 FPS; p95 24.81 ms; >50ms 57; max 331.9 ms; UI truncation 0
+
+=== edgecases ===
+
+Initial state intro
+Cold start retries the expired read once, without replaying transactions
+Pause, film skip, map, SMS, interrupted turnaround
+Automatic manoeuvre and fuel reserve
+Server reload preserves both gauges
+First residential floor, call directions, no instant exit
+Organiser loads next parcel on refusal from driver's seat
+Both archive sides and locked gate stop a sprint, open gate reaches manifest
+Refusal at false landing keeps feet on stairs
+Capture, pause during chase and UI suppression
+All five optional broadcasts
+Blackout with empty battery, lift interlock and switch
+Intercom cancel, leading zero, entry debounce
+Menu restores fog, streetlights and visitor
+Optional paper under door 22 does not change the clue count
+Clean cutscene exits in reduced-motion mode
+Audio graph 44/44 ready and master mute
+Offline failover after lost dispatcher
+COMPLETE
+
+=== interface ===
+
+86 pages x 6 sizes, 8094 text checks, 186 adjacent text checks, 12 projected markers
+COMPLETE
+
+=== shopping ===
+
+No accidental spend, failed purchases, brakes and battery
+Torch use during return trip, next shift and register refill
+Upgrades, one-shift coffee and loaded register code
+Bonus bus bought before and after finale, played, replayed, skipped and reset
+COMPLETE
+
+=== Levels · раздельные источники ===
+
+Source      peak        maxRMS      RMS        frames
+breath      0.058       0.013       0.004      362
+buzzer      0.309       0.128       0.086      70
+door        0.174       0.038       0.006      41
+drip        0.094       0.015       0.002      216
+echo        0.230       0.051       0.009      149
+fabric      0.567       0.149       0.042      51
+groan       0.665       0.321       0.121      362
+gust        0.620       0.252       0.086      339
+hinge       0.126       0.033       0.014      68
+hiss        1.000       0.354       0.085      150
+hum         0.189       0.088       0.083      264
+inhale      0.145       0.038       0.012      260
+joint       0.616       0.171       0.054      37
+knock       0.440       0.221       0.057      96
+lift        0.883       0.336       0.064      129
+motor       0.331       0.180       0.112      362
+paper       0.101       0.031       0.010      43
+pulse       0.852       0.478       0.169      362
+rain        0.026       0.014       0.006      362
+rake        1.000       0.679       0.327      53
+relay       0.031       0.006       0.001      50
+ring        0.601       0.159       0.068      220
+shaft       1.000       0.337       0.046      362
+signal      0.087       0.038       0.018      150
+sms         0.019       0.011       0.005      32
+snarl       0.138       0.041       0.026      84
+start       1.000       0.828       0.469      293
+static      0.893       0.207       0.155      362
+step        0.230       0.051       0.009      149
+switch      0.782       0.292       0.088      27
+tap         0.200       0.049       0.014      210
+wind        0.035       0.012       0.005      362
+wipers      0.551       0.361       0.111      362
+
+=== mix ===
+
+Phone peak 0.147 RMS 0.0233 frames 57
+Depot peak 0.081 RMS 0.0131 frames 103
+Ignition peak 0.144 RMS 0.0236 frames 179
+Driving peak 0.084 RMS 0.0292 frames 165
+Radio noise peak 0.098 RMS 0.0111 frames 71
+Station peak 0.055 RMS 0.0183 frames 100
+Lift peak 0.062 RMS 0.0067 frames 91
+Walk / blackout peak 0.145 RMS 0.0102 frames 139
+False attack peak 0.139 RMS 0.0191 frames 96
+Pursuit peak 0.175 RMS 0.0235 frames 130
+Contact peak 0.185 RMS 0.0210 frames 100
+Intercom call peak 0.057 RMS 0.0126 frames 96 | buzzer 0.04835
+Wrong flat peak 0.152 RMS 0.0176 frames 198 | receiver 0.09381  line 0.02624  whisper 0.20827
+Unlock peak 0.132 RMS 0.0121 frames 182 | hinge 0.06172
+Lift arrival peak 0.160 RMS 0.0097 frames 255 | cable 0.00002  bell 0.09908  landing 0.05022
+Lift in motion peak 0.208 RMS 0.0157 frames 358 | tram 0.04369  shaft 0.07930  bell 0.08884
+Approaching peak 0.064 RMS 0.0090 frames 289 | lung 0.00676  throat 0.11179  tread 0.12581  heel 0.05267
+Breath 48.8 to 29.4 studs. Gain 0.411 to 1.549
+Slam and retreat peak 0.196 RMS 0.0221 frames 100 | landing 0.10287  knock 0.13037
+Slow steps peak 0.089 RMS 0.0113 frames 510 | tread 0.12581  heel 0.05267  throat 0.11181  lung 0.09277
+Lift attack peak 0.134 RMS 0.0255 frames 77 | hiss 0.13500  snarl 0.11334  rake 0.06030
+Lost shift peak 0.031 RMS 0.0061 frames 91
+Hang-up, slam, loss and restart clean
+21 mix samples. Pause, restart and mute OK
+COMPLETE
+
+=== gearweek ===
+
+01 • 11 / 2 • 300 RUB • clues 0 • V6 • 36.9s
+02 • 14 / 15 • 600 RUB • clues 0 • V1 • 84.2s
+Journal 03. House 18. Night 1. 0200000030091093065053
+Turn #03 at -0.1, -199.4, forward / reverse / forward, error 0.56 deg
+Route #03 to -156, -314 via 2 junctions
+03 • 18 / 27 • 900 RUB • clues 0 • V2 • 148.1s
+Turn #03 at -155.9, -307.4, forward / reverse / forward, error 0.45 deg
+Route #03 to 0, 0 via 2 junctions
+Purchase coffee, cash 700
+04 • 12 / 6 • 1000 RUB • clues 1 • V3 • 226.9s
+Intercom 5 OK
+05 • 13 / 17 • 1300 RUB • clues 1 • V4 • 276.1s
+06 • 16 / 32 • 1600 RUB • clues 1 • V5 • 324.6s
+Turn #06 at -0.1, -319.5, forward / reverse / forward, error 0.32 deg
+Purchase bag, cash 500
+07 stairs OK
+07 • 13 / 36 • 800 RUB • clues 1 • V6 • 406.0s
+Journal 08. House 19. Night 3. 3700001271944401357076
+Turn #08 at -0.1, -199.3, forward / reverse / forward, error 0.32 deg
+Route #08 to -156, -209 via 2 junctions
+08 • 19 / 9 • 1100 RUB • clues 1 • V1 • 467.3s
+Radio 09 at 100.7
+Turn #09 at -155.8, -202.2, forward / reverse / forward, error 0.32 deg
+Route #09 to 0, -206 via 2 junctions
+09 • 14 / 24 • 1400 RUB • clues 1 • V2 • 527.4s
+Turn #09 at -0.1, -199.1, forward / reverse / forward, error -0.39 deg
+Purchase finder, cash 100
+Journal 10. House 20. Night 4. 3900005112032900282252
+Route #10 to -109, -380 via 1 junctions
+10 • 20 / 31 • 400 RUB • clues 3 • V3 • 613.2s
+Turn #11 at -102.5, -379.9, forward / reverse / forward, error -0.28 deg
+Route #11 to 0, -86 via 1 junctions
+11 • 12 / 8 • 700 RUB • clues 3 • V4 • 676.8s
+Power restored
+Radio 12 at 101.5
+Turn #12 at 0.2, -92.8, forward / reverse / forward, error -0.42 deg
+Route #12 to -156, -209 via 2 junctions
+12 • 19 / 19 • 1000 RUB • clues 3 • V5 • 736.2s
+Turn #12 at -155.8, -202.4, forward / reverse / forward, error 0.54 deg
+Route #12 to 0, 0 via 2 junctions
+Purchase brakes, cash 200
+13 • 16 / 11 • 500 RUB • clues 7 • V6 • 830.1s
+Return pursuit #13, payment intact
+Turn #14 at -0.0, -319.4, forward / reverse / forward, error 0.40 deg
+14 • 14 / 18 • 800 RUB • clues 7 • V1 • 884.8s
+Radio 15 at 100.4
+Turn #15 at 0.0, -212.7, forward / reverse / forward, error -0.56 deg
+15 • 15 / 34 • 1100 RUB • clues 7 • V2 • 937.4s
+Turn #15 at -0.1, -319.1, forward / reverse / forward, error 0.34 deg
+Purchase coffee, cash 900
+Journal 16. House 11. Night 6. 4500327678150701511989
+Intercom 16 OK
+16 • 11 / 4 • 1200 RUB • clues 7 • V3 • 1013.8s
+17 Успел к лифту. Кофе помогает. Шаги стихнут через 5 секунд.
+17 • 13 / 20 • 1500 RUB • clues 7 • V4 • 1062.4s
+Journal 18. House 18. Night 6. 4701310718059802433512
+Radio 18 at 101.8
+Turn #18 at -0.0, -199.2, forward / reverse / forward, error 0.52 deg
+Route #18 to -156, -314 via 2 junctions
+18 • 18 / 28 • 1800 RUB • clues 7 • V5 • 1124.7s
+Turn #18 at -156.0, -307.1, forward / reverse / forward, error 0.48 deg
+Route #18 to 0, 0 via 2 junctions
+19 • 12 / 13 • 2100 RUB • clues 7 • V6 • 1206.7s
+Radio 20 at 100.8
+20 • 14 / 22 • 2400 RUB • clues 7 • V1 • 1254.6s
+Next waybill read
+21 • 13 / 36 • 2700 RUB • clues 7 • V2 • 1304.9s
+Last salary paid for extra departure. Remaining 0 RUB.
+COMPLETE  DDDDDDDDDDDDDDDDDDDDD  Сотрудник месяца
+Closed lift transfers 82, discontinuous rider views or open doors 0
+Camera 46.85 deg/frame, 46.85 outside chase; wiper 11.87; displacement 2.52 studs
+Camera by state: free 46.85, chase 35.30, scare 46.13 deg/frame. Peak #06 350.11s free, dt 47.49ms
+Frames in car 7629, walking 15483, chase 116, SMS 827, carrying 8499
+Render 24411 frames / 542.1 s; 45.0 FPS; p95 48.83 ms; >50ms 1117; max 251.7 ms; UI truncation 0
+Longest interval: #15 975.35s driving, busy=false, carry=false, visitor=false
+
+=== finalrun ===
+
+01 • 11 / 2 • 300 RUB • clues 0 • V1 • 37.6s
+02 • 14 / 15 • 600 RUB • clues 0 • V2 • 85.0s
+Journal 03. House 18. Night 1. 0200000030091093060055
+Turn #03 at -0.0, -199.3, forward / reverse / forward, error 0.33 deg
+Route #03 to -156, -314 via 2 junctions
+03 • 18 / 27 • 900 RUB • clues 0 • V3 • 149.8s
+Turn #03 at -156.0, -307.2, forward / reverse / forward, error 0.39 deg
+Route #03 to 0, 0 via 2 junctions
+04 • 12 / 6 • 500 RUB • clues 1 • V4 • 230.7s
+Intercom 5 OK
+05 • 13 / 17 • 800 RUB • clues 1 • V5 • 281.6s
+06 • 16 / 32 • 1100 RUB • clues 1 • V6 • 333.2s
+Turn #06 at -0.0, -319.2, forward / reverse / forward, error 0.34 deg
+07 stairs OK
+07 • 13 / 36 • 1400 RUB • clues 1 • V1 • 414.5s
+Journal 08. House 19. Night 3. 0700001271091075140260
+Turn #08 at -0.0, -199.2, forward / reverse / forward, error 0.42 deg
+Route #08 to -156, -209 via 2 junctions
+08 • 19 / 9 • 1700 RUB • clues 1 • V2 • 476.0s
+Turn #09 at -155.9, -202.2, forward / reverse / forward, error 0.50 deg
+Route #09 to 0, -206 via 2 junctions
+09 • 14 / 24 • 2000 RUB • clues 1 • V3 • 536.8s
+Turn #09 at -0.3, -199.3, forward / reverse / forward, error -0.49 deg
+Journal 10. House 20. Night 4. 0900005111100050200246
+Route #10 to -109, -380 via 1 junctions
+10 • 20 / 31 • 2300 RUB • clues 3 • V4 • 624.2s
+Turn #11 at -102.2, -380.0, forward / reverse / forward, error 0.31 deg
+Route #11 to 0, -86 via 1 junctions
+11 • 12 / 8 • 2600 RUB • clues 3 • V5 • 689.7s
+Power restored
+Turn #12 at -0.0, -92.5, forward / reverse / forward, error -0.51 deg
+Route #12 to -156, -209 via 2 junctions
+12 • 19 / 19 • 2900 RUB • clues 3 • V6 • 749.8s
+Return pursuit #12, payment intact
+Turn #12 at -155.8, -202.4, forward / reverse / forward, error 0.52 deg
+Route #12 to 0, 0 via 2 junctions
+13 • 16 / 11 • 3200 RUB • clues 7 • V1 • 845.9s
+Turn #14 at -0.0, -319.2, forward / reverse / forward, error 0.49 deg
+14 • 14 / 18 • 3500 RUB • clues 7 • V2 • 899.4s
+Turn #15 at -0.0, -212.5, forward / reverse / forward, error 0.34 deg
+15 • 15 / 34 • 3800 RUB • clues 7 • V3 • 954.5s
+Turn #15 at 0.1, -319.3, forward / reverse / forward, error 0.45 deg
+Journal 16. House 11. Night 6. 1500327677100000380229
+Intercom 16 OK
+16 • 11 / 4 • 4100 RUB • clues 7 • V4 • 1031.8s
+17 Успел к лифту. Ложные шаги стихнут через 20 секунд в стоящей машине.
+17 • 13 / 20 • 4400 RUB • clues 7 • V5 • 1084.0s
+Journal 18. House 18. Night 6. 1701310717091000440288
+Turn #18 at -0.1, -199.5, forward / reverse / forward, error 0.46 deg
+Route #18 to -156, -314 via 2 junctions
+18 • 18 / 28 • 4700 RUB • clues 7 • V6 • 1149.0s
+Turn #18 at -156.0, -307.3, forward / reverse / forward, error -0.44 deg
+Route #18 to 0, 0 via 2 junctions
+19 • 12 / 13 • 5000 RUB • clues 7 • V1 • 1232.0s
+20 • 14 / 22 • 5300 RUB • clues 7 • V2 • 1280.9s
+21 • 13 / 36 • 5600 RUB • clues 7 • V3 • 1331.1s
+COMPLETE  DDDDDDDDDDDDDDDDDDDDD  Сотрудник месяца
+Closed lift transfers 82, discontinuous rider views or open doors 0
+Camera 46.75 deg/frame, 46.75 outside chase; wiper 11.87; displacement 2.52 studs
+Camera by state: free 46.75, chase 34.91, scare 45.35 deg/frame. Peak #03 108.42s free, dt 21.05ms
+Frames in car 7844, walking 16219, chase 132, SMS 887, carrying 8963
+Render 25139 frames / 510.1 s; 49.3 FPS; p95 41.16 ms; >50ms 823; max 311.4 ms; UI truncation 0
+Longest interval: #06 310.07s street, busy=false, carry=true, visitor=true
+
+=== finalrun_realtime ===
+
+01 • 11 / 2 • 300 RUB • clues 0 • V3 • 35.2s
+02 • 14 / 15 • 600 RUB • clues 0 • V4 • 78.9s
+Journal 03. House 18. Night 1. 0200000030091093062093
+Turn #03 at -0.0, -199.4, forward / reverse / forward, error 0.56 deg
+Route #03 to -156, -314 via 2 junctions
+03 • 18 / 27 • 900 RUB • clues 0 • V5 • 141.8s
+Turn #03 at -156.0, -307.4, forward / reverse / forward, error -0.53 deg
+Route #03 to 0, 0 via 2 junctions
+04 • 12 / 6 • 500 RUB • clues 1 • V6 • 220.7s
+Intercom 5 OK
+05 • 13 / 17 • 800 RUB • clues 1 • V1 • 267.9s
+06 • 16 / 32 • 1100 RUB • clues 1 • V2 • 318.2s
+Turn #06 at -0.0, -319.5, forward / reverse / forward, error 0.47 deg
+07 stairs OK
+07 • 13 / 36 • 1400 RUB • clues 1 • V3 • 397.3s
+Journal 08. House 19. Night 3. 0700001271091076142217
+Turn #08 at -0.0, -199.5, forward / reverse / forward, error 0.52 deg
+Route #08 to -156, -209 via 2 junctions
+08 • 19 / 9 • 1700 RUB • clues 1 • V4 • 457.8s
+Turn #09 at -155.9, -202.4, forward / reverse / forward, error 0.54 deg
+Route #09 to 0, -206 via 2 junctions
+09 • 14 / 24 • 2000 RUB • clues 1 • V5 • 518.4s
+Turn #09 at -0.2, -199.3, forward / reverse / forward, error -0.52 deg
+Journal 10. House 20. Night 4. 0900005111100051202203
+Route #10 to -109, -380 via 1 junctions
+10 • 20 / 31 • 2300 RUB • clues 3 • V6 • 602.1s
+Turn #11 at -102.4, -380.1, forward / reverse / forward, error 0.52 deg
+Route #11 to 0, -86 via 1 junctions
+11 • 12 / 8 • 2600 RUB • clues 3 • V1 • 663.8s
+Power restored
+Turn #12 at 0.1, -92.6, forward / reverse / forward, error -0.50 deg
+Route #12 to -156, -209 via 2 junctions
+12 • 19 / 19 • 2900 RUB • clues 3 • V2 • 722.8s
+Return pursuit #12, payment intact
+Turn #12 at -155.9, -202.4, forward / reverse / forward, error 0.52 deg
+Route #12 to 0, 0 via 2 junctions
+13 • 16 / 11 • 3200 RUB • clues 7 • V3 • 816.9s
+Turn #14 at -0.0, -319.5, forward / reverse / forward, error 0.51 deg
+14 • 14 / 18 • 3500 RUB • clues 7 • V4 • 866.5s
+Turn #15 at -0.0, -212.5, forward / reverse / forward, error 0.51 deg
+15 • 15 / 34 • 3800 RUB • clues 7 • V5 • 919.8s
+Turn #15 at 0.1, -319.4, forward / reverse / forward, error 0.51 deg
+Journal 16. House 11. Night 6. 1500327677100000382267
+Intercom 16 OK
+16 • 11 / 4 • 4100 RUB • clues 7 • V6 • 995.5s
+17 Успел к лифту. Ложные шаги стихнут через 20 секунд в стоящей машине.
+17 • 13 / 20 • 4400 RUB • clues 7 • V1 • 1043.9s
+Journal 18. House 18. Night 6. 1701310717091000442229
+Turn #18 at -0.0, -199.4, forward / reverse / forward, error 0.49 deg
+Route #18 to -156, -314 via 2 junctions
+18 • 18 / 28 • 4700 RUB • clues 7 • V2 • 1107.4s
+Turn #18 at -156.1, -307.4, forward / reverse / forward, error -0.50 deg
+Route #18 to 0, 0 via 2 junctions
+19 • 12 / 13 • 5000 RUB • clues 7 • V3 • 1187.7s
+20 • 14 / 22 • 5300 RUB • clues 7 • V4 • 1233.6s
+21 • 13 / 36 • 5600 RUB • clues 7 • V5 • 1282.8s
+COMPLETE  DDDDDDDDDDDDDDDDDDDDD  Сотрудник месяца
+Studio median/p95 ms. Actor Mesh. Courier Mesh. Frame interval, game render callback, renderer CPU/GPU. RAM in MB.
+Night1 frames=10757 frame=16.76/21.34 lua=1.23/2.57 cpu=11.05/16.96 gpu=2.59/5.42 >50ms=7 lua>16.67ms=0 inst=79354 RAM=3086.5
+Night2 frames=8480 frame=17.26/35.53 lua=1.17/3.65 cpu=12.66/27.56 gpu=3.33/7.91 >50ms=57 lua>16.67ms=1 inst=79465 RAM=3087.3
+Night3 frames=11422 frame=16.74/21.37 lua=1.21/2.50 cpu=11.14/16.48 gpu=2.89/6.05 >50ms=6 lua>16.67ms=0 inst=79489 RAM=3157.1
+Night4 frames=12699 frame=16.68/18.94 lua=1.25/2.44 cpu=10.81/14.73 gpu=2.66/5.52 >50ms=5 lua>16.67ms=0 inst=79526 RAM=3156.6
+Night5 frames=11474 frame=16.64/18.94 lua=1.16/2.23 cpu=10.61/14.35 gpu=2.79/5.55 >50ms=3 lua>16.67ms=0 inst=79489 RAM=3160.7
+Night6 frames=11462 frame=16.68/19.95 lua=1.17/2.44 cpu=10.79/15.47 gpu=2.79/5.96 >50ms=9 lua>16.67ms=0 inst=79489 RAM=3162.3
+Night7 frames=7832 frame=16.64/18.62 lua=1.00/1.99 cpu=9.90/14.43 gpu=2.71/6.04 >50ms=3 lua>16.67ms=0 inst=79489 RAM=3171.3
+Menu frames=129 frame=18.81/38.46 lua=0.95/2.17 cpu=15.45/31.28 gpu=2.61/4.51 >50ms=6 lua>16.67ms=0
+Film frames=2335 frame=16.70/20.87 lua=0.54/1.35 cpu=8.53/15.72 gpu=1.98/4.28 >50ms=1 lua>16.67ms=0
+Street frames=9545 frame=16.67/21.32 lua=1.18/1.97 cpu=12.14/17.06 gpu=3.29/6.41 >50ms=12 lua>16.67ms=0
+Car frames=23257 frame=16.85/22.53 lua=1.89/2.88 cpu=12.70/17.76 gpu=3.42/6.53 >50ms=43 lua>16.67ms=1
+Entrance frames=11419 frame=16.67/20.69 lua=0.68/1.60 cpu=10.55/16.05 gpu=2.98/5.70 >50ms=11 lua>16.67ms=0
+Lift frames=17115 frame=16.70/20.78 lua=1.13/1.99 cpu=9.16/15.51 gpu=2.24/5.47 >50ms=19 lua>16.67ms=0
+Landing frames=9821 frame=16.71/20.17 lua=0.56/1.93 cpu=8.44/14.30 gpu=1.81/3.57 >50ms=2 lua>16.67ms=0
+Hunt frames=589 frame=16.66/18.80 lua=0.98/1.66 cpu=8.33/10.51 gpu=2.09/3.76 >50ms=0 lua>16.67ms=0
+Closed lift transfers 82, discontinuous rider views or open doors 0
+Camera 31.52 deg/frame, 31.52 outside chase; wiper 14.80; displacement 2.27 studs
+Camera by state: free 31.52, chase 10.93, scare 17.04 deg/frame. Peak #06 307.94s free, dt 63.11ms
+Frames in car 23257, walking 47910, chase 387, SMS 2813, carrying 26087
+Render 74126 frames / 1283.4 s; 57.8 FPS; p95 21.04 ms; >50ms 359; max 275.8 ms; UI truncation 0
+Longest interval: #06 304.60s street, busy=false, carry=true, visitor=false
+
+=== profile ===
+
+Median/p95 (ms). Total = own render callback. Frame includes Studio and display waits.
+Menu 56.4fps frames=108 frame=16.969/20.939 total=0.982/1.436 rig=0.632/0.908 wheels=0.002/0.003 audio=0.017/0.032 fog=0.141/0.235 scene=381/180923
+StillMenu 60.1fps frames=108 frame=16.724/21.832 total=0.139/0.234 rig=0.003/0.004 wheels=0.002/0.003 audio=0.015/0.025 fog=0.050/0.101 scene=378/181647
+Street 59.9fps frames=108 frame=16.729/21.830 total=0.350/0.556 rig=0.002/0.003 wheels=0.002/0.003 events=0.023/0.035 HUD=0.069/0.117 audio=0.015/0.025 fog=0.134/0.227 scene=396/168810
+Parcel 60.0fps frames=108 frame=16.935/19.969 total=1.001/1.600 rig=0.666/1.098 wheels=0.002/0.003 events=0.023/0.040 HUD=0.075/0.119 audio=0.016/0.027 fog=0.145/0.265 scene=398/172174
+Idling 59.9fps frames=108 frame=16.924/21.768 total=0.667/1.051 rig=0.002/0.003 drive=0.008/0.011 wheels=0.273/0.435 events=0.024/0.038 HUD=0.075/0.163 audio=0.024/0.044 fog=0.164/0.314 scene=357/168580
+Driving 59.0fps frames=108 frame=16.952/21.813 total=1.912/2.562 rig=0.002/0.003 drive=0.630/0.901 pivot=0.616/0.884 wheels=0.705/1.056 events=0.023/0.032 HUD=0.101/0.152 audio=0.033/0.056 fog=0.209/0.422 scene=354/163340
+WindowOffAxis 58.2fps frames=108 frame=16.983/26.021 total=0.597/0.881 rig=0.002/0.004 wheels=0.002/0.003 events=0.159/0.239 HUD=0.082/0.120 audio=0.025/0.049 fog=0.220/0.348 scene=274/144100
+WindowInView 60.2fps frames=108 frame=16.555/25.274 total=0.984/1.533 rig=0.441/0.726 wheels=0.002/0.003 events=0.141/0.216 HUD=0.073/0.124 audio=0.016/0.025 fog=0.238/0.372 scene=119/93325
+Corridor 60.0fps frames=108 frame=16.864/19.083 total=0.510/1.322 rig=0.109/0.953 wheels=0.002/0.003 events=0.124/0.209 HUD=0.056/0.093 audio=0.026/0.050 fog=0.002/0.003 scene=69/10536
+Boiler 59.9fps frames=108 frame=16.892/22.345 total=1.338/2.093 rig=1.029/1.646 wheels=0.002/0.003 events=0.039/0.059 HUD=0.060/0.093 audio=0.024/0.053 fog=0.068/0.104 scene=68/5660
+Handset 59.9fps frames=108 frame=16.951/23.002 total=0.418/1.170 rig=0.003/0.742 wheels=0.002/0.003 events=0.018/0.025 HUD=0.119/0.194 audio=0.016/0.026 fog=0.070/0.107 scene=60/3236
+Lift 60.0fps frames=108 frame=16.854/20.104 total=0.363/0.575 rig=0.002/0.003 wheels=0.002/0.002 events=0.018/0.037 HUD=0.148/0.229 audio=0.024/0.036 fog=0.002/0.003 scene=30/2258
+WrongFloor 60.0fps frames=108 frame=16.893/19.041 total=0.905/1.362 rig=0.476/0.805 wheels=0.002/0.002 events=0.017/0.026 HUD=0.128/0.222 audio=0.033/0.048 fog=0.002/0.003 scene=71/62374
+Escape 60.1fps frames=183 frame=16.892/19.590 total=0.870/1.283 rig=0.447/0.754 wheels=0.002/0.002 events=0.147/0.260 HUD=0.046/0.066 audio=0.041/0.069 fog=0.002/0.003 scene=15/1618
+Chase 60.0fps frames=186 frame=16.784/19.180 total=0.897/1.352 rig=0.473/0.774 wheels=0.002/0.003 events=0.159/0.260 HUD=0.047/0.071 audio=0.045/0.081 fog=0.002/0.003 scene=95/69777
+Caught 60.0fps frames=217 frame=16.934/19.875 total=0.893/1.329 rig=0.481/0.786 wheels=0.002/0.003 events=0.148/0.265 HUD=0.043/0.080 audio=0.045/0.073 fog=0.002/0.003 scene=89/62431
+COMPLETE
+
+=== transitions ===
+
+Milliseconds, max     frame      sync    render      pose
+Menu                  27.20      0.00      1.49      0.95
+Intro phone           19.98      9.63      2.10      0.75
+Courier on            18.64      0.00      1.47      0.96
+Courier off           17.94      0.72      1.28      0.73
+Parcel on             18.90      0.00      1.68      1.19
+Parcel off            19.88      1.14      0.52      0.01
+Visitor on            21.87      0.00      1.39      0.87
+Visitor off           20.04      0.38      0.51      0.00
+Menu on               21.04      9.32      1.58      0.85
+Menu off              21.07      7.78      1.52      0.83
+Parcel on             21.88      0.00      1.61      1.10
+Parcel off            18.11      0.74      0.50      0.00
+Visitor on            20.20      0.00      1.05      0.70
+Visitor off           22.22      0.43      0.48      0.00
+Menu on               25.75      9.14      1.82      0.97
+Menu off              19.06     10.04      1.62      0.93
+Parcel on             17.18      0.00      1.58      1.13
+Parcel off            22.00      0.78      0.53      0.00
+Visitor on            18.04      0.00      1.10      0.68
+Visitor off           22.05      0.56      0.42      0.01
+Menu on               25.04     10.88      1.76      1.12
+Menu off              26.56      7.98      2.09      1.13
+Scene on 4            18.03      0.19      1.90      0.00
+Scene off 4           18.03      0.27      0.54      0.00
+Scene on 7            18.47      0.15      0.59      0.00
+Scene off 7           19.01      0.36      0.72      0.00
+Scene on 10           19.97      0.15      2.90      0.00
+Scene off 10          18.97      0.72      0.52      0.00
+Scene on 13           21.08      0.15      1.38      0.00
+Scene off 13          17.86      0.27      0.58      0.00
+Scene on 16           23.14      0.14      1.71      0.00
+Scene off 16          19.11      0.18      0.56      0.00
+Scene on 19           18.10      0.16      1.09      0.00
+Scene off 19          18.02      0.40      0.51      0.01
+Scene on D            17.84      0.18      2.02      0.00
+Scene off D           27.69      0.82      0.66      0.00
+Scene on R            23.73      0.26     16.59      0.00
+Scene off R           21.11      9.97      1.75      0.00
+Scene on B            24.91      0.14      2.02      0.00
+Scene off B           25.27      0.83      0.75      0.00
+Scene on bus          26.96      0.22     15.32      0.00
+Scene off bus         21.27     11.26      1.30      0.00
+COMPLETE
+
+=== limbs ===
+
+COMPLETE 17 clips, 27 joints, 1042639 bytes, 131 chunks
+
+=== steps ===
+
+Week 0 OK, 625 poses
+Week 1 OK, 1167 poses
+Week 2 OK, 1799 poses
+Week 3 OK, 2455 poses
+Week 4 OK, 3117 poses
+Week 5 OK, 3695 poses
+Foot 0.00100, 0 violations. seed=0 case=3 hz=60 t=3.000 Boot-1 at 3.340 12.021 26.629
+Flight 0.00925, 0 violations. seed=0 case=3 hz=60 t=3.083 Hook1 at 1.486 10.829 24.691
+Jamb 0.13004, 0 violations. seed=3 case=4 hz=60 t=1.700 Little1 at -2.735 14.744 36.391
+Lintel 0.86603, 0 violations. seed=1 case=4 hz=30 t=1.467 Hood at -0.166 20.024 37.240
+Back 0.43607, 0 violations. seed=5 case=3 hz=20 t=0.500 Wrist1 at -2.402 16.740 44.464
+24 pursuits, 6 escapes, 3695 poses. Contact within .04 on 671/747 stair poses.
+COMPLETE
+
+=== parts-steps ===
+
+Week 0 OK, 625 poses
+Week 1 OK, 1167 poses
+Week 2 OK, 1799 poses
+Week 3 OK, 2455 poses
+Week 4 OK, 3117 poses
+Week 5 OK, 3695 poses
+Foot 0.00101, 0 violations. seed=0 case=3 hz=60 t=3.900 Boot-1 at 3.198 2.421 10.972
+Flight 0.00628, 0 violations. seed=0 case=3 hz=60 t=3.083 Hook1 at 1.488 10.826 24.694
+Jamb 0.12857, 0 violations. seed=3 case=4 hz=60 t=1.700 Little1 at -2.736 14.730 36.365
+Lintel 0.86849, 0 violations. seed=1 case=4 hz=30 t=1.467 Hood at -0.238 20.022 37.216
+Back 0.46512, 0 violations. seed=5 case=3 hz=20 t=0.500 Wrist1 at -2.394 16.861 44.435
+24 pursuits, 6 escapes, 3695 poses. Contact within .04 on 664/747 stair poses.
+COMPLETE
+
+=== parts-profile ===
+
+Median/p95 (ms). Total = own render callback. Frame includes Studio and display waits.
+Menu 48.1fps frames=108 frame=20.374/31.274 total=4.285/5.421 rig=3.933/4.922 wheels=0.002/0.003 audio=0.020/0.029 fog=0.171/0.293 scene=340/151766
+StillMenu 60.1fps frames=108 frame=16.322/21.902 total=0.145/0.212 rig=0.002/0.003 wheels=0.002/0.002 audio=0.016/0.024 fog=0.048/0.099 scene=345/158780
+Street 60.0fps frames=108 frame=16.962/21.821 total=0.346/0.502 rig=0.002/0.003 wheels=0.002/0.002 events=0.024/0.036 HUD=0.068/0.106 audio=0.015/0.025 fog=0.130/0.238 scene=403/173036
+Parcel 60.0fps frames=108 frame=16.680/21.350 total=0.922/1.367 rig=0.605/0.928 wheels=0.002/0.002 events=0.023/0.033 HUD=0.071/0.135 audio=0.016/0.024 fog=0.130/0.217 scene=404/175996
+Idling 60.0fps frames=108 frame=16.758/20.018 total=0.667/1.162 rig=0.002/0.003 drive=0.008/0.011 wheels=0.260/0.424 events=0.025/0.037 HUD=0.073/0.127 audio=0.021/0.038 fog=0.171/0.356 scene=358/171242
+Driving 58.0fps frames=108 frame=16.957/25.032 total=1.959/2.681 rig=0.002/0.003 drive=0.679/0.987 pivot=0.666/0.969 wheels=0.705/1.074 events=0.023/0.035 HUD=0.103/0.170 audio=0.034/0.057 fog=0.221/0.462 scene=371/163596
+WindowOffAxis 60.0fps frames=108 frame=16.866/20.909 total=0.488/0.764 rig=0.002/0.003 wheels=0.002/0.002 events=0.124/0.224 HUD=0.066/0.101 audio=0.025/0.045 fog=0.166/0.280 scene=288/145668
+WindowInView 32.0fps frames=108 frame=30.199/39.221 total=12.164/15.109 rig=11.563/14.421 wheels=0.002/0.002 events=0.136/0.218 HUD=0.067/0.106 audio=0.018/0.028 fog=0.216/0.336 scene=92/41209
+Corridor 60.0fps frames=108 frame=16.886/21.242 total=0.448/1.323 rig=0.099/0.896 wheels=0.002/0.002 events=0.113/0.184 HUD=0.061/0.095 audio=0.024/0.050 fog=0.002/0.003 scene=69/10584
+Boiler 35.8fps frames=108 frame=27.925/35.060 total=11.515/15.080 rig=11.177/14.734 wheels=0.002/0.002 events=0.042/0.059 HUD=0.060/0.092 audio=0.018/0.045 fog=0.070/0.105 scene=68/5680
+Handset 59.8fps frames=108 frame=16.915/20.890 total=0.458/1.166 rig=0.003/0.753 wheels=0.002/0.003 events=0.019/0.028 HUD=0.137/0.249 audio=0.016/0.026 fog=0.088/0.115 scene=59/3264
+Lift 60.0fps frames=108 frame=16.914/19.077 total=0.360/0.539 rig=0.002/0.003 wheels=0.002/0.002 events=0.018/0.027 HUD=0.140/0.230 audio=0.024/0.037 fog=0.002/0.003 scene=30/2258
+WrongFloor 34.2fps frames=108 frame=29.092/33.612 total=12.183/14.756 rig=11.729/14.240 wheels=0.002/0.002 events=0.018/0.027 HUD=0.131/0.215 audio=0.034/0.057 fog=0.002/0.003 scene=44/49964
+Escape 45.7fps frames=138 frame=17.918/34.761 total=0.702/13.812 rig=0.175/13.377 wheels=0.002/0.002 events=0.141/0.278 HUD=0.048/0.073 audio=0.043/0.076 fog=0.002/0.003 scene=15/1618
+Chase 31.2fps frames=96 frame=31.890/40.518 total=12.513/16.395 rig=12.038/15.728 wheels=0.002/0.002 events=0.144/0.248 HUD=0.047/0.071 audio=0.053/0.089 fog=0.002/0.003 scene=68/71867
+Caught 35.6fps frames=128 frame=29.046/38.141 total=11.900/14.577 rig=11.383/13.974 wheels=0.002/0.002 events=0.139/0.239 HUD=0.043/0.076 audio=0.053/0.093 fog=0.002/0.003 scene=61/48713
+COMPLETE
+
+=== lens ===
+
+Near plane 0.1000, FOV 82, 21:9
+32 attacks: 832 poses, 0 overlapping bounds. Nearest mask 1.576. Tightest bounds 0.3487 parcel side 1 case 1 0.490 Little1 -0.2173, -0.7515, -0.9077 to 0.5337, -0.4356, -0.3363
+Stage 7 OK, 24 captures
+Stage 12 OK, 48 captures
+Stage 17 OK, 72 captures
+72 chases and grabs: 8100 poses, 0 overlapping bounds. Nearest mask 1.210. Tightest bounds 0.0359 #7 seed 0 x -4.12 t 2.200 Claw1 -0.9558, -0.9249, -0.3036 to 0.1023, -0.1228, 0.4455
+COMPLETE
+
+=== parts-lens ===
+
+Near plane 0.1000, FOV 82, 21:9
+32 attacks: 832 poses, 0 overlapping bounds. Nearest mask 1.576. Tightest bounds 0.3497 parcel side -1 case 1 0.490 Little-1 -0.5181, -0.7593, -0.8935 to 0.1925, -0.4366, -0.3153
+Stage 7 OK, 24 captures
+Stage 12 OK, 48 captures
+Stage 17 OK, 72 captures
+72 chases and grabs: 8100 poses, 0 overlapping bounds. Nearest mask 1.210. Tightest bounds 0.0316 #7 seed 0 x -4.12 t 2.200 Claw1 -0.9514, -0.9249, -0.2943 to 0.1067, -0.1185, 0.4485
+COMPLETE
+
+=== occlusion ===
+
+Order 7, 704 ticks. Catch, sprint and flash, full and reduced motion OK
+Order 12, 1474 ticks. Catch, sprint and flash, full and reduced motion OK
+Order 17, 2102 ticks. Catch, sprint and flash, full and reduced motion OK
+1051 visible poses, 0 frames behind player, 0 resumptions. 0 vertices. Nearest depth behind eye 0.0000
+COMPLETE
+
+=== parts-occlusion ===
+
+Order 7, 704 ticks. Catch, sprint and flash, full and reduced motion OK
+Order 12, 1474 ticks. Catch, sprint and flash, full and reduced motion OK
+Order 17, 2102 ticks. Catch, sprint and flash, full and reduced motion OK
+Same off-camera frames. Median motion.update 20.257 ms always posed, 0.267 ms culled
+828 visible poses, 223 frames behind player, 19 resumptions. 8705920 vertices. Nearest depth behind eye 3.0510
+COMPLETE
+
+=== gearweek_realtime ===
+
+01 • 11 / 2 • 300 RUB • clues 0 • V2 • 33.7s
+02 • 14 / 15 • 600 RUB • clues 0 • V3 • 79.1s
+Journal 03. House 18. Night 1. 0200000030091093061074
+Turn #03 at -0.0, -199.4, forward / reverse / forward, error 0.51 deg
+Route #03 to -156, -314 via 2 junctions
+03 • 18 / 27 • 900 RUB • clues 0 • V4 • 143.5s
+Turn #03 at -156.0, -307.4, forward / reverse / forward, error -0.51 deg
+Route #03 to 0, 0 via 2 junctions
+Purchase coffee, cash 700
+04 • 12 / 6 • 1000 RUB • clues 1 • V5 • 219.9s
+Intercom 5 OK
+05 • 13 / 17 • 1300 RUB • clues 1 • V6 • 267.3s
+06 • 16 / 32 • 1600 RUB • clues 1 • V1 • 316.0s
+Turn #06 at -0.0, -319.4, forward / reverse / forward, error 0.54 deg
+Purchase bag, cash 500
+07 stairs OK
+07 • 13 / 36 • 800 RUB • clues 1 • V2 • 395.2s
+Journal 08. House 19. Night 3. 3700001271944501254639
+Turn #08 at -0.0, -199.4, forward / reverse / forward, error 0.48 deg
+Route #08 to -156, -209 via 2 junctions
+08 • 19 / 9 • 1100 RUB • clues 1 • V3 • 454.7s
+Radio 09 at 100.7
+Turn #09 at -155.9, -202.3, forward / reverse / forward, error 0.53 deg
+Route #09 to 0, -206 via 2 junctions
+09 • 14 / 24 • 1400 RUB • clues 1 • V4 • 515.3s
+Turn #09 at -0.2, -199.3, forward / reverse / forward, error -0.52 deg
+Purchase finder, cash 100
+Journal 10. House 20. Night 4. 3900005112033000179860
+Route #10 to -109, -380 via 1 junctions
+10 • 20 / 31 • 400 RUB • clues 3 • V5 • 598.3s
+Turn #11 at -102.5, -380.1, forward / reverse / forward, error 0.51 deg
+Route #11 to 0, -86 via 1 junctions
+11 • 12 / 8 • 700 RUB • clues 3 • V6 • 660.1s
+Power restored
+Radio 12 at 101.5
+Turn #12 at 0.0, -92.6, forward / reverse / forward, error 0.41 deg
+Route #12 to -156, -209 via 2 junctions
+12 • 19 / 19 • 1000 RUB • clues 3 • V1 • 718.1s
+Turn #12 at -155.9, -202.4, forward / reverse / forward, error 0.54 deg
+Route #12 to 0, 0 via 2 junctions
+Purchase brakes, cash 200
+13 • 16 / 11 • 500 RUB • clues 7 • V2 • 808.1s
+Return pursuit #13, payment intact
+Turn #14 at -0.0, -319.4, forward / reverse / forward, error 0.48 deg
+14 • 14 / 18 • 800 RUB • clues 7 • V3 • 860.5s
+Radio 15 at 100.4
+Turn #15 at -0.0, -212.6, forward / reverse / forward, error 0.53 deg
+15 • 15 / 34 • 1100 RUB • clues 7 • V4 • 913.0s
+Turn #15 at 0.0, -319.4, forward / reverse / forward, error 0.50 deg
+Purchase coffee, cash 900
+Journal 16. House 11. Night 6. 4500327678150701409529
+Intercom 16 OK
+16 • 11 / 4 • 1200 RUB • clues 7 • V5 • 987.1s
+17 Успел к лифту. Кофе помогает. Шаги стихнут через 5 секунд.
+17 • 13 / 20 • 1500 RUB • clues 7 • V6 • 1033.6s
+Journal 18. House 18. Night 6. 4701310718059802331171
+Radio 18 at 101.8
+Turn #18 at -0.0, -199.4, forward / reverse / forward, error 0.50 deg
+Route #18 to -156, -314 via 2 junctions
+18 • 18 / 28 • 1800 RUB • clues 7 • V1 • 1096.1s
+Turn #18 at -156.1, -307.4, forward / reverse / forward, error -0.54 deg
+Route #18 to 0, 0 via 2 junctions
+19 • 12 / 13 • 2100 RUB • clues 7 • V2 • 1175.2s
+Radio 20 at 100.8
+20 • 14 / 22 • 2400 RUB • clues 7 • V3 • 1221.0s
+Next waybill read
+21 • 13 / 36 • 2700 RUB • clues 7 • V4 • 1271.6s
+Last salary paid for extra departure. Remaining 0 RUB.
+COMPLETE  DDDDDDDDDDDDDDDDDDDDD  Сотрудник месяца
+Studio median/p95 ms. Actor Mesh. Courier Mesh. Frame interval, game render callback, renderer CPU/GPU. RAM in MB.
+Night1 frames=8360 frame=19.20/40.79 lua=1.43/4.75 cpu=15.09/31.12 gpu=3.38/8.56 >50ms=132 lua>16.67ms=1 inst=79354 RAM=3029.8
+Night2 frames=8688 frame=17.34/34.93 lua=1.14/3.43 cpu=13.05/27.58 gpu=3.35/7.63 >50ms=43 lua>16.67ms=2 inst=79465 RAM=3033.8
+Night3 frames=9720 frame=17.85/34.35 lua=1.38/3.44 cpu=13.91/27.03 gpu=3.41/8.14 >50ms=65 lua>16.67ms=2 inst=79489 RAM=3039.4
+Night4 frames=10038 frame=17.95/38.20 lua=1.56/4.10 cpu=13.76/29.18 gpu=3.39/7.97 >50ms=97 lua>16.67ms=1 inst=79526 RAM=3046.1
+Night5 frames=11442 frame=16.71/19.79 lua=1.18/2.31 cpu=11.45/15.50 gpu=3.06/5.81 >50ms=6 lua>16.67ms=1 inst=79489 RAM=3057.2
+Night6 frames=10747 frame=16.83/21.43 lua=1.11/2.67 cpu=11.47/17.15 gpu=2.94/6.28 >50ms=29 lua>16.67ms=1 inst=79489 RAM=3092.6
+Night7 frames=6742 frame=17.18/40.50 lua=1.26/3.61 cpu=11.47/32.00 gpu=3.04/9.25 >50ms=64 lua>16.67ms=2 inst=79489 RAM=3098.5
+Menu frames=131 frame=26.11/81.86 lua=0.61/3.73 cpu=17.95/46.21 gpu=3.73/8.15 >50ms=18 lua>16.67ms=0
+Film frames=2743 frame=16.91/28.14 lua=0.75/2.72 cpu=10.66/21.60 gpu=2.71/7.32 >50ms=7 lua>16.67ms=0
+Street frames=7581 frame=17.43/37.31 lua=1.29/2.89 cpu=13.96/30.27 gpu=3.82/8.42 >50ms=60 lua>16.67ms=0
+Car frames=18866 frame=18.59/41.89 lua=2.14/4.90 cpu=14.65/31.90 gpu=3.88/8.18 >50ms=267 lua>16.67ms=2
+Entrance frames=10699 frame=16.86/31.78 lua=0.75/2.11 cpu=12.15/25.39 gpu=3.47/7.23 >50ms=51 lua>16.67ms=7
+Lift frames=15972 frame=16.88/30.24 lua=1.17/2.72 cpu=11.07/23.16 gpu=2.67/6.82 >50ms=37 lua>16.67ms=0
+Landing frames=9216 frame=16.82/27.52 lua=0.64/2.51 cpu=10.19/21.29 gpu=2.20/5.16 >50ms=7 lua>16.67ms=1
+Hunt frames=572 frame=16.70/18.40 lua=0.94/2.00 cpu=9.06/12.20 gpu=2.47/3.98 >50ms=0 lua>16.67ms=0
+Closed lift transfers 82, discontinuous rider views or open doors 0
+Camera 39.10 deg/frame, 39.10 outside chase; wiper 16.10; displacement 3.28 studs
+Camera by state: free 39.10, chase 11.48, scare 15.07 deg/frame. Peak #06 340.74s free, dt 35.33ms
+Frames in car 18866, walking 43545, chase 369, SMS 2208, carrying 23926
+Render 65737 frames / 1286.0 s; 51.1 FPS; p95 37.10 ms; >50ms 1587; max 284.4 ms; UI truncation 0
+Longest interval: #02 59.79s street, busy=false, carry=true, visitor=false
+
+=== Corners ===
+
+OK 100 road pairs, 21510 footprint samples, 40 turns at 15–120 Hz, 72 reversals on the extension
+
+=== Hunt ===
+
+Hunt OK 1440 outcomes, 6 variants, 15-144 Hz. Peak 28.65, closest escape 1.484 studs
+
+=== Assemblies ===
+
+OK: 9464 parts, 151424 poses, max positional drift 0.0000453, orientation vector error 0.0000004
+
+=== Routes ===
+
+{"success":true,"seven":"0600000631100065115260","freeEndings":6,"last":"2010485757085065535211"}
+
+=== Checkpoints ===
+
+OK: retries, lost acknowledgment, UserIds, revision conflicts, backup, read/write failures and corrupt data
+
+=== Steering ===
+
+15 fps | arc 185.10 degrees | clearance 3.44 studs | reverse OK | barrier OK
+30 fps | arc 181.97 degrees | clearance 3.43 studs | reverse OK | barrier OK
+60 fps | arc 181.86 degrees | clearance 3.43 studs | reverse OK | barrier OK
+120 fps | arc 181.94 degrees | clearance 3.43 studs | reverse OK | barrier OK
+
+=== Turnaround ===
+
+Assisted turns: 196 completed, 164 declined, clearance 0.031
+
+=== Economy ===
+
+OK: 6786 checkpoints; 128 baskets x 6 seeds; braking 13.13 -> 8.76 studs
+
+================== АРХИВ ПРЕДЫДУЩЕГО ЭТАПА ==================
+
+NIGHT DELIVERY   /   Roblox Studio   /   ПК
+Проверка локальной сборки. Три сюжетных исхода, покупки, отдельный рейс после финала.
+В журнале полных маршрутов clues означает битовую маску, 7 соответствует всем трём документам.
+В finalrun и gearweek ускорено игровое время. В gearweek_realtime используется обычный шаг игры.
+
+=== finalrun · журнал маршрута с фарами и батарейкой ===
+
+01 • 11 / 2 • 300 RUB • clues 0 • V5 • 15.8s
+02 • 14 / 15 • 600 RUB • clues 0 • V6 • 32.1s
+03 • 15 / 27 • 900 RUB • clues 0 • V1 • 47.9s
+Turn 01 at -319.5, forward / reverse / forward, error -0.17 deg
+04 • 12 / 6 • 500 RUB • clues 1 • V2 • 78.3s
+Intercom 5 OK
+05 • 13 / 17 • 800 RUB • clues 1 • V3 • 91.7s
+06 • 16 / 32 • 1100 RUB • clues 1 • V4 • 107.9s
+Turn 02 at -319.5, forward / reverse / forward, error 0.28 deg
+07 stairs OK
+07 • 13 / 36 • 1400 RUB • clues 1 • V5 • 146.5s
+Turn 03 at -199.7, forward / reverse / forward, error 0.01 deg
+08 • 11 / 9 • 1700 RUB • clues 1 • V6 • 168.2s
+Turn 04 at -91.9, forward / reverse / forward, error 0.43 deg
+09 • 14 / 24 • 2000 RUB • clues 1 • V1 • 189.8s
+Turn 05 at -199.8, forward / reverse / forward, error -0.55 deg
+10 • 16 / 31 • 2300 RUB • clues 3 • V2 • 224.1s
+Turn 06 at -320.0, forward / reverse / forward, error 0.08 deg
+11 • 12 / 8 • 2600 RUB • clues 3 • V3 • 248.0s
+Power restored
+Turn 07 at -92.1, forward / reverse / forward, error 0.32 deg
+12 • 15 / 19 • 2900 RUB • clues 3 • V4 • 272.6s
+Turn 08 at -319.8, forward / reverse / forward, error 0.27 deg
+13 • 16 / 11 • 3200 RUB • clues 7 • V5 • 320.7s
+Turn 09 at -320.0, forward / reverse / forward, error 0.39 deg
+14 • 14 / 18 • 3500 RUB • clues 7 • V6 • 340.5s
+Turn 10 at -212.6, forward / reverse / forward, error -0.38 deg
+15 • 15 / 34 • 3800 RUB • clues 7 • V1 • 359.2s
+Turn 11 at -319.9, forward / reverse / forward, error -0.16 deg
+Intercom 16 OK
+16 • 11 / 4 • 4100 RUB • clues 7 • V2 • 392.2s
+17 Успел к лифту. Ложные шаги стихнут через 20 секунд в стоящей машине.
+17 • 13 / 20 • 4400 RUB • clues 7 • V3 • 412.7s
+18 • 16 / 28 • 4700 RUB • clues 7 • V4 • 430.2s
+Turn 12 at -319.7, forward / reverse / forward, error 0.22 deg
+19 • 12 / 13 • 5000 RUB • clues 7 • V5 • 460.7s
+20 • 14 / 22 • 5300 RUB • clues 7 • V6 • 475.9s
+21 • 13 / 36 • 5600 RUB • clues 7 • V1 • 491.7s
+COMPLETE  DDDDDDDDDDDDDDDDDDDDD  Сотрудник месяца
+Camera 46.95 deg/frame, 46.95 outside chase; wiper 11.87; displacement 2.52 studs
+Frames in car 4232, walking 4157, chase 51, SMS 961, carrying 2210
+Render 9415 frames / 209.1 s; 45.0 FPS; p95 45.10 ms; >50ms 306; max 284.1 ms; UI truncation 0
+Longest interval: #16 390.64s hall, busy=false, carry=true, visitor=false
+
+=== gearweek · выборка событий и результаты ===
+
+Purchase coffee, cash 700
+Purchase bag, cash 500
+Radio 09 at 100.7
+Purchase finder, cash 100
+Radio 12 at 101.5
+Purchase brakes, cash 200
+Radio 15 at 100.4
+Purchase coffee, cash 900
+17 Успел к лифту. Кофе помогает. Шаги стихнут через 5 секунд.
+Radio 18 at 101.8
+Radio 20 at 100.8
+20 • 14 / 22 • 2400 RUB • clues 7 • V2 • 467.6s
+Next waybill read
+21 • 13 / 36 • 2700 RUB • clues 7 • V3 • 483.9s
+Last salary paid for extra departure. Remaining 0 RUB.
+COMPLETE  DDDDDDDDDDDDDDDDDDDDD  Сотрудник месяца
+Camera 46.88 deg/frame, 46.88 outside chase; wiper 11.87; displacement 2.52 studs
+Frames in car 4320, walking 3879, chase 48, SMS 945, carrying 2109
+Render 9503 frames / 190.0 s; 50.0 FPS; p95 36.32 ms; >50ms 52; max 182.8 ms; UI truncation 0
+Longest interval: #08 161.51s driving, busy=false, carry=true, visitor=false
+
+=== branches ===
+
+Menus and bad code OK
+Full ending R and restoration OK
+21: Увольнение balance 5300
+Full ending B and restoration OK
+21: Конец смены balance 5300
+07: Успел к лифту. Ложные шаги стихнут через 20 секунд в стоящей машине.
+07: refusal and 20s recovery OK
+COMPLETE
+Render 2523 frames / 59.1 s; 42.7 FPS; p95 47.31 ms; >50ms 102; max 254.8 ms; UI truncation 0
+
+=== edgecases ===
+
+Initial state intro
+Pause, film skip, map, SMS, interrupted turnaround
+Automatic manoeuvre and fuel reserve
+Server reload preserves both gauges
+Refusal at false landing keeps feet on stairs
+Capture, pause during chase and UI suppression
+All five optional broadcasts
+Blackout with empty battery, lift interlock and switch
+Intercom cancel, leading zero, entry debounce
+Menu restores fog, streetlights and visitor
+Optional paper under door 22 does not change the clue count
+Clean cutscene exits in reduced-motion mode
+Audio graph 27/27 ready and master mute
+Offline failover after lost dispatcher
+COMPLETE
+
+=== shopping ===
+
+No accidental spend, failed purchases, brakes and battery
+Torch use during return trip, next shift and register refill
+Upgrades, one-shift coffee and loaded register code
+Bonus bus bought before and after finale, played, replayed, skipped and reset
+COMPLETE
+
+=== sightings ===
+
+Rim 90/90, minimum centre above carpet 0.543
+Block 12 gaze OK, facade gap 0.680, sole -0.0000
+Block 13 gaze OK, facade gap 0.582, sole -0.0000
+Block 16 gaze OK, facade gap 0.573, sole -0.0000
+COMPLETE
+
+=== interface ===
+
+80 pages x 6 sizes, 10050 text checks, 210 adjacent text checks
+COMPLETE
+
+=== Gallery · дополнительные проверки масштаба ===
+
+1062 visible text checks / 0 issues
+894 visible text checks / 0 issues
+
+=== Измерения исходных эффектов · Levels ===
+
+Source      peak        maxRMS      RMS        frames
+breath      0.058       0.013       0.004      326
+buzzer      0.309       0.128       0.089      60
+door        0.174       0.038       0.007      36
+drip        0.094       0.015       0.002      190
+echo        0.230       0.051       0.009      130
+groan       0.665       0.321       0.121      326
+gust        0.620       0.252       0.084      305
+hinge       0.126       0.033       0.014      58
+hum         0.189       0.088       0.083      233
+knock       0.440       0.221       0.057      82
+lift        0.883       0.336       0.065      110
+motor       0.331       0.180       0.114      326
+paper       0.101       0.031       0.009      38
+pulse       0.852       0.478       0.171      326
+rain        0.026       0.014       0.006      326
+relay       0.031       0.006       0.001      43
+ring        0.601       0.159       0.067      194
+shaft       1.000       0.337       0.046      326
+signal      0.087       0.038       0.018      131
+sms         0.019       0.011       0.006      29
+start       1.000       0.828       0.482      261
+static      0.893       0.207       0.156      326
+step        0.230       0.051       0.009      130
+switch      0.782       0.292       0.081      24
+tap         0.200       0.049       0.014      184
+wind        0.035       0.012       0.005      326
+wipers      0.551       0.361       0.113      326
+
+=== mix · измерения после сведения ===
+
+Phone peak 0.139 RMS 0.0232 frames 52
+Depot peak 0.083 RMS 0.0125 frames 104
+Ignition peak 0.145 RMS 0.0252 frames 181
+Driving peak 0.097 RMS 0.0293 frames 186
+Radio noise peak 0.101 RMS 0.0125 frames 71
+Station peak 0.075 RMS 0.0196 frames 100
+Lift peak 0.143 RMS 0.0157 frames 92
+Walk / blackout peak 0.132 RMS 0.0101 frames 138
+Pursuit peak 0.314 RMS 0.0291 frames 145
+Pause, restart and mute OK
+COMPLETE
+
+=== profile · выборка до привязки деталей к жёстким группам ===
+
+Median/p95 (ms). Total = own render callback. Frame includes Studio and display waits.
+Menu 28.1fps frame=34.551/45.285 total=18.254/22.846 rig=18.053/22.542
+Parcel 60.4fps frame=16.830/19.048 total=2.096/3.288 rig=1.909/3.014
+Driving 49.4fps frame=20.077/25.987 total=5.054/6.511 rig=0.005/0.009 drive=3.986/5.150 pivot=3.966/5.135
+WindowOffAxis 33.5fps frame=30.023/34.837 total=15.556/18.303 rig=15.176/17.892
+WindowInView 34.5fps frame=28.998/33.700 total=15.846/19.669 rig=15.430/19.285
+
+=== profile · выборка после привязки ===
+
+Menu 52.0fps frame=19.009/23.795 total=4.722/5.739 rig=4.544/5.521
+Parcel 60.0fps frame=16.857/18.596 total=0.828/1.302 rig=0.651/1.011
+Driving 58.9fps frame=16.902/20.024 total=2.189/2.864 rig=0.006/0.010 drive=0.862/1.294 pivot=0.848/1.209
+WindowOffAxis 60.0fps frame=16.777/18.336 total=0.309/0.475 rig=0.004/0.006
+WindowInView 60.4fps frame=16.226/18.149 total=3.638/5.229 rig=3.293/4.817
+
+=== transitions · выборка до исключения повторной загрузки деталей ===
+
+Milliseconds, max     frame      sync    render      pose
+Menu                  22.05      0.00      5.85      5.60
+Intro phone           96.14      3.36     78.52     77.19
+Courier on           155.87      0.00    114.93    114.46
+Courier off           92.27      1.41     72.77     72.36
+Parcel on             28.99      0.00     13.04     12.72
+Parcel off            17.99     11.18      0.24      0.01
+Visitor on           125.36      0.00     91.69     91.45
+Visitor off           72.96     66.83      0.38      0.01
+
+=== transitions · выборка после оптимизации ===
+
+Milliseconds, max     frame      sync    render      pose
+Menu                  23.05      0.00      6.48      6.28
+Intro phone           19.88      2.31      5.86      4.77
+Courier on            19.03      0.00      6.15      5.93
+Courier off           21.00      1.06      4.82      4.17
+Parcel on             18.96      0.00      1.40      1.18
+Parcel off            17.98      0.82      0.21      0.00
+Visitor on            45.47      0.00      9.46      9.03
+Visitor off           36.75      9.54      0.56      0.00
+
+=== Assemblies ===
+
+OK: 5042 parts, 80672 poses, max positional drift 0.0000449, orientation vector error 0.0000003
+
+=== Routes ===
+
+{"success":true,"seven":"0600000631100065115260","freeEndings":6,"last":"2010485757085065535211"}
+
+=== Turnaround ===
+
+Assisted turns: 196 completed, 164 declined, clearance 0.031
+
+=== Economy ===
+
+OK: 6786 checkpoints; 128 baskets x 6 seeds; braking 13.13 -> 8.76 studs
+
+=== Steering ===
+
+15 fps | arc 185.10 degrees | clearance 3.44 studs | reverse OK | barrier OK
+30 fps | arc 181.97 degrees | clearance 3.43 studs | reverse OK | barrier OK
+60 fps | arc 181.86 degrees | clearance 3.43 studs | reverse OK | barrier OK
+120 fps | arc 181.94 degrees | clearance 3.43 studs | reverse OK | barrier OK
+
+=== Checkpoints ===
+
+OK: retries, lost acknowledgment, UserIds, revision conflicts, backup, read/write failures and corrupt data
+
+=== gearweek_realtime · обычная скорость игры ===
+
+01 • 11 / 2 • 300 RUB • clues 0 • V5 • 17.4s
+02 • 14 / 15 • 600 RUB • clues 0 • V6 • 33.5s
+03 • 15 / 27 • 900 RUB • clues 0 • V1 • 48.9s
+Turn 01 at -319.4, forward / reverse / forward, error 0.41 deg
+Purchase coffee, cash 700
+04 • 12 / 6 • 1000 RUB • clues 1 • V2 • 78.7s
+Intercom 5 OK
+05 • 13 / 17 • 1300 RUB • clues 1 • V3 • 90.9s
+06 • 16 / 32 • 1600 RUB • clues 1 • V4 • 105.4s
+Turn 02 at -319.6, forward / reverse / forward, error 0.31 deg
+Purchase bag, cash 500
+07 stairs OK
+07 • 13 / 36 • 800 RUB • clues 1 • V5 • 143.7s
+Turn 03 at -200.3, forward / reverse / forward, error 0.47 deg
+08 • 11 / 9 • 1100 RUB • clues 1 • V6 • 164.2s
+Radio 09 at 100.7
+Turn 04 at -92.6, forward / reverse / forward, error 0.51 deg
+09 • 14 / 24 • 1400 RUB • clues 1 • V1 • 184.6s
+Turn 05 at -199.3, forward / reverse / forward, error 0.32 deg
+Purchase finder, cash 100
+10 • 16 / 31 • 400 RUB • clues 3 • V2 • 218.8s
+Turn 06 at -319.5, forward / reverse / forward, error 0.44 deg
+11 • 12 / 8 • 700 RUB • clues 3 • V3 • 241.7s
+Power restored
+Radio 12 at 101.5
+Turn 07 at -91.6, forward / reverse / forward, error 0.49 deg
+12 • 15 / 19 • 1000 RUB • clues 3 • V4 • 265.4s
+Turn 08 at -319.6, forward / reverse / forward, error 0.37 deg
+Purchase brakes, cash 200
+13 • 16 / 11 • 500 RUB • clues 7 • V5 • 312.8s
+Turn 09 at -319.4, forward / reverse / forward, error 0.52 deg
+14 • 14 / 18 • 800 RUB • clues 7 • V6 • 331.6s
+Radio 15 at 100.4
+Turn 10 at -212.7, forward / reverse / forward, error 0.45 deg
+15 • 15 / 34 • 1100 RUB • clues 7 • V1 • 349.2s
+Turn 11 at -319.2, forward / reverse / forward, error 0.51 deg
+Purchase coffee, cash 900
+Intercom 16 OK
+16 • 11 / 4 • 1200 RUB • clues 7 • V2 • 381.1s
+17 Успел к лифту. Кофе помогает. Шаги стихнут через 5 секунд.
+17 • 13 / 20 • 1500 RUB • clues 7 • V3 • 398.7s
+Radio 18 at 101.8
+18 • 16 / 28 • 1800 RUB • clues 7 • V4 • 413.6s
+Turn 12 at -319.3, forward / reverse / forward, error 0.50 deg
+19 • 12 / 13 • 2100 RUB • clues 7 • V5 • 443.7s
+Radio 20 at 100.8
+20 • 14 / 22 • 2400 RUB • clues 7 • V6 • 457.8s
+Next waybill read
+21 • 13 / 36 • 2700 RUB • clues 7 • V1 • 473.6s
+Last salary paid for extra departure. Remaining 0 RUB.
+COMPLETE  DDDDDDDDDDDDDDDDDDDDD  Сотрудник месяца
+Camera 36.64 deg/frame, 36.64 outside chase; wiper 21.57; displacement 4.92 studs
+Frames in car 9335, walking 10084, chase 148, SMS 2433, carrying 5354
+Render 22461 frames / 487.4 s; 46.1 FPS; p95 41.26 ms; >50ms 524; max 308.6 ms; UI truncation 0
+Longest interval: #03 55.92s driving, busy=false, carry=false, visitor=false
+
+=== Основное место · первая смена, клавиатура и мышь в Studio ===
+
+Проверка обычного ввода до правки подсказок первого этажа и баланса в журнале.
+Наблюдавшиеся подсказки и суммы, по порядку
+intro   /   Забери коробку
+sit   /   Выйти из машины
+stop 11   /   Выйти из машины
+11 entrance   /   Войти в подъезд
+apt 2   /   Оставить у квартиры 2
+paid 1   /   300 ₽
+order 2   /   кв. 15
+box 2   /   Взять коробку
+stop 14   /   Выйти из машины
+14 entrance   /   вызвать лифт
+apt 15   /   Оставить у квартиры 15
+paid 2   /   600 ₽
+order 3   /   кв. 27
+box 3   /   Взять коробку
+stop 15   /   Выйти из машины
+15 entrance   /   вызвать лифт
+apt 27   /   Оставить у квартиры 27
+paid 3   /   900 ₽
+leaving #3   /   Верни машину на склад
+back to car   /   Сесть за руль
+T   /   Выйти из машины
+cash 900   /   На руках   900 ₽
+brakes offer   /   После покупки останется 100 ₽
+paid brakes   /   На руках   100 ₽
+paid battery   /   На руках   0 ₽
+charged   /   Заряд   100%
+
+park11   Z=-86.690  Look.Z=-1.000
+park14   Z=-206.241  Look.Z=-1.000
+park15   Z=-324.869  Look.Z=-1.000
+turnout   Z=-318.669  Look.Z=1.000
+Завершено три заказа. Выручка 900 ₽, тормоза 800 ₽, батарейка 100 ₽, на руках 0 ₽.
+Код в кассе после двух покупок 3300000070878600105705.

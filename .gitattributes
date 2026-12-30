@@ -1,0 +1,9 @@
+# Keep the generated places and offline assets intact on Windows.
+* text=auto eol=lf
+*.rbxlx binary
+*.blend binary
+*.jpg binary
+*.png binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary

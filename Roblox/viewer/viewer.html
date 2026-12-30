@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1010">
+<title>Сменщик • Ночная доставка</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs">
+<defs>
+ <filter id="ink" x="-14%" y="-15%" width="130%" height="140%">
+  <feTurbulence type="fractalNoise" baseFrequency=".037 .28" numOctaves="3" seed="3" result="noise"/>
+  <feDisplacementMap in="SourceGraphic" in2="noise" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+ </filter>
+ <filter id="rough" x="-7%" y="-16%" width="114%" height="132%">
+  <feTurbulence type="turbulence" baseFrequency=".14 .36" numOctaves="2" seed="2" result="scratch"/>
+  <feDisplacementMap in="SourceGraphic" in2="scratch" scale="2.8" xChannelSelector="R" yChannelSelector="G"/>
+ </filter>
+ <path id="lettering" d="M37 10L32 5 19 9 10 24 6 46 8 62 13 68 23 65 32 55 M40 71L50 9 56 48 73 10 73 68 M110 9L90 12 84 68 105 63 M87 39L103 34 M121 8L115 67 M141 5L136 70 M119 40L140 35 M154 8L151 65 188 63 M172 14L168 62 M191 7L186 65 195 64 193 81 M206 6L202 66 228 8 223 65 M243 8L237 68 M267 4L241 36 262 69"/>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+ <symbol id="moon" viewBox="0 0 24 24"><path d="M20.5 14.8A9 9 0 0 1 9.2 3.5a9 9 0 1 0 11.3 11.3Z"/></symbol>
+ <symbol id="quiet" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="waves" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q6 7 0 14"/></symbol>
+ <symbol id="full" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+ <symbol id="small" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6"/></symbol>
+ <symbol id="talons" viewBox="0 0 24 24"><path d="M7.5 22 3.2 13l.6-2 2.4 2.8-1-8 1.2-2L9.7 12l-.9-9.2L10 1l2.4 10.1 1-7.5 1.6-1.5.4 10.3 2-6.1 1.7-1 .4 9.7-4.1 7M10 15l3 2 3.1-3"/></symbol>
+ <symbol id="focus" viewBox="0 0 24 24"><path d="M2 8V3h5m10 0h5v5m0 8v5h-5m-10 0H2v-5M4 12Q12 2 20 12 12 22 4 12Z"/><circle cx="12" cy="12" r="2.5"/></symbol>
+ <symbol id="spin" viewBox="0 0 24 24"><path d="M11 18c-5.3-.2-9-2.5-9-6s4.5-6 10-6 10 2.5 10 6q0 3-5 5m-9-3 3.5 4L7 21"/><path d="M12 3v18" stroke-dasharray="1 3"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 1 3 6.7M3 5.5V12h6.5"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.5v17L21 12z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+ <symbol id="step" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4.5 5v14L16 12zM17 5h2.5v14H17z"/></symbol>
+ <symbol id="loop" viewBox="0 0 24 24"><path d="M3 11V9q0-3 3-3h14m-4-4 4 4-4 4m5 3v2q0 3-3 3H4m4-4-4 4 4 4"/></symbol>
+ <symbol id="drag" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="cut" viewBox="0 0 24 24"><path d="M3 9h18v12H3zM3 9l-1-4 18-3 .8 4L3 9zm4-5l3 3.6m3-4.4l3 3.5M3 13h18M6 13l3-4m3 4l3-4m3 4l3-4"/></symbol>
+ <symbol id="strip" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM7 3v18M17 3v18M7 12h10M3 7h4m-4 5h4m-4 5h4M17 7h4m-4 5h4m-4 5h4"/></symbol>
+</defs>
+</svg>
+<div id="backdrop" aria-hidden="true"></div>
+<div class="room" aria-hidden="true"><div class="stair"></div><div class="lamp"></div></div>
+<main id="stage" aria-label="Интерактивная модель Сменщика">
+ <canvas id="view" aria-label="Удерживайте и ведите, чтобы повернуть. Колесо меняет масштаб. Двойной щелчок приближает лицо." tabindex="0"></canvas>
+</main>
+<div class="grain" aria-hidden="true"></div>
+<header>
+ <div class="brand">
+  <svg class="stamp" viewBox="0 0 45 42" aria-hidden="true"><g filter="url(#ink)" stroke="currentColor" fill="none" stroke-width="2.7">
+    <path d="M4 12 22 3l18 9-2 19-16 9L6 31 4 12l18 9 18-9M22 21l.2 18M12 8l19 9v8"/><path d="M9 21l8 3m-7 1 5 3"/></g></svg>
+  НОЧНАЯ ДОСТАВКА
+ </div>
+ <div class="lighting" role="group" aria-label="Освещение">
+  <button id="studio" aria-label="Студия" aria-pressed="true" title="Студийный свет (L)"><svg><use href="#sun"/></svg><span>Студия</span></button>
+  <button id="hall" aria-label="Подъезд" aria-pressed="false" title="Тёмный подъезд с фонарём (L)"><svg><use href="#moon"/></svg><span>Подъезд</span></button>
+ </div>
+ <button id="cinemaOpen" aria-keyshortcuts="B" aria-label="Фильм из Blender" title="Фильм из Blender · на паузе открывает текущий кадр (B)" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#cut"/></svg><span>Кино</span></button>
+ <button id="albumOpen" aria-keyshortcuts="G" aria-label="Кадры из игры" title="Кадры из игры со спойлерами (G)" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#strip"/></svg><span>В игре</span></button>
+ <button id="sound" class="icon" aria-label="Включить звук" aria-pressed="false" title="Включить звук (S)"><svg><use href="#quiet"/></svg></button>
+ <button id="fullscreen" class="icon" aria-label="На весь экран" title="На весь экран (F)"><svg><use href="#full"/></svg></button>
+</header>
+<aside id="catalog">
+ <div class="title">
+  <h1 aria-label="Сменщик"><svg viewBox="0 0 279 95" role="img" aria-label="Сменщик"><g stroke="currentColor" fill="none" stroke-linejoin="bevel" transform="translate(2 3) rotate(-1.6 130 40)">
+   <use href="#lettering" stroke-width="6.8" filter="url(#rough)"/><use href="#lettering" x="3" y="1" stroke-width=".8" opacity=".8"/>
+   <path d="M12 23 6 65M20 5l-8 9M50 4 39 76M68 45l3-36M88 7l-6 62M119 4l-6 67m30-49-5 53M168 24l-3 45m22-27 3-40M206 6l-7 64m23-49 10-17m8 39-2 34m2-41 27 38" stroke-width="1.4"/>
+   <path d="M2 83Q169 66 276 78L199 78 259 83Q169 75 2 83ZM42 86 158 77 84 84Z" stroke="none" fill="var(--red)" filter="url(#ink)"/>
+  </g></svg></h1>
+ </div>
+ <div class="caption"><span>Анимации</span><i></i><button id="playAll" aria-label="Все анимации подряд" aria-pressed="false" aria-keyshortcuts="K"><svg><use href="#play"/></svg>Все <span id="count"></span></button></div>
+ <nav id="list" aria-label="Анимации персонажа"></nav>
+</aside>
+<div id="mobile-nav">
+ <button class="icon reverse" id="prevTake" aria-label="Предыдущая анимация"><svg><use href="#next"/></svg></button>
+ <label><span id="mobile-title"></span><select id="mobileSelect" aria-label="Выбор анимации"></select></label>
+ <button class="icon" id="nextTake" aria-label="Следующая анимация"><svg><use href="#next"/></svg></button>
+</div>
+<div id="tools" role="group" aria-label="Камера">
+ <button class="icon" id="face" aria-label="Рассмотреть лицо" aria-pressed="false" data-tip="Лицо · M"><svg><use href="#focus"/></svg></button>
+ <button class="icon" id="hands" aria-label="Рассмотреть правую кисть" aria-pressed="false" data-tip="Правая кисть · H"><svg><use href="#talons"/></svg></button>
+ <button class="icon" id="auto" aria-label="Автоповорот" aria-pressed="false" data-tip="Автоповорот · A"><svg><use href="#spin"/></svg></button>
+ <i></i>
+ <button class="icon" id="closer" aria-label="Приблизить" data-tip="Приблизить · +"><svg><use href="#plus"/></svg></button>
+ <button class="icon" id="farther" aria-label="Отдалить" data-tip="Отдалить · −"><svg><use href="#minus"/></svg></button>
+ <button class="icon" id="resetCam" aria-label="Сбросить вид" data-tip="Сбросить вид · R"><svg><use href="#reset"/></svg></button>
+</div>
+<div id="help"><span id="frameReadout"></span><span id="gesture"><svg><use href="#drag"/></svg> Вращайте мышью <b>·</b> Колесо для масштаба</span></div>
+<footer>
+ <div class="transport">
+  <button class="icon reverse" id="prevFrame" aria-label="Кадр назад" title="Кадр назад (←)"><svg><use href="#step"/></svg></button>
+  <button class="icon" id="toggle" aria-label="Пауза" title="Пауза (пробел)"><svg><use href="#pause"/></svg></button>
+  <button class="icon" id="nextFrame" aria-label="Кадр вперёд" title="Кадр вперёд (→)"><svg><use href="#step"/></svg></button>
+ </div>
+ <output id="now" for="seek"></output>
+ <div class="track"><div class="ruler"></div><input id="seek" type="range" min="0" max="1" step="any" value="0" aria-label="Кадр анимации"></div>
+ <span id="end"></span>
+ <label id="speed"><span id="rate">1×</span><select aria-label="Скорость воспроизведения" title="Скорость воспроизведения" id="speedSelect">
+ <option value=".1">0,1×</option><option value=".25">0,25×</option><option value=".5">0,5×</option><option value=".75">0,75×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label>
+ <button class="icon" id="repeat" aria-label="Повтор" aria-pressed="true" title="Повтор анимации"><svg><use href="#loop"/></svg></button>
+</footer>
+<dialog id="cinema" aria-label="Сменщик в Blender">
+ <div class="projector">
+  <div class="reelTop">
+   <div class="film-label"><svg aria-hidden="true"><use href="#cut"/></svg> СМЕНЩИК <b>BLENDER</b></div>
+   <button id="movieSound" class="icon" aria-label="Включить звук" aria-pressed="false" title="Включить звук (S)"><svg><use href="#quiet"/></svg></button>
+   <button id="movieFull" class="icon" aria-label="На весь экран" title="На весь экран (F)"><svg><use href="#full"/></svg></button>
+   <button id="leaveCinema" class="icon" aria-label="Закрыть фильм" title="Закрыть фильм (Esc)" autofocus><svg viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+  </div>
+  <div class="reelScreen">
+   <video id="movie" playsinline disablepictureinpicture preload="none" aria-label="Сменщик, 11 анимаций из Blender"></video>
+   <button id="curtain" aria-label="Воспроизвести или поставить на паузу" tabindex="-1"></button>
+   <p id="movieError" role="status" hidden>Браузер не открыл видео. <a id="saveFilm" download="Smenchik.mp4">Сохранить MP4</a></p>
+  </div>
+  <div class="reelDesk">
+   <div class="cut">
+    <span id="cutNumber"></span>
+    <strong id="cutTitle"></strong>
+   </div>
+   <span id="movieFrame"><span id="longMovieFrame"></span><span id="shortMovieFrame"></span></span>
+   <button id="inspectFrame" title="Рассмотреть эту позу в 3D (M)" aria-keyshortcuts="M"><svg aria-hidden="true"><use href="#spin"/></svg><span>В 3D</span></button>
+   <div class="transport">
+    <button class="icon reverse" id="moviePrev" aria-label="Кадр назад" title="Кадр назад (←)"><svg><use href="#step"/></svg></button>
+    <button class="icon" id="movieToggle" aria-label="Воспроизвести" title="Воспроизвести (пробел)"><svg><use href="#play"/></svg></button>
+    <button class="icon" id="movieNext" aria-label="Кадр вперёд" title="Кадр вперёд (→)"><svg><use href="#step"/></svg></button>
+   </div>
+   <output id="movieNow" for="movieSeek"></output>
+   <div class="track">
+    <div id="cuts" aria-hidden="true"></div>
+    <input id="movieSeek" type="range" min="0" max="517" step="1" value="0" aria-label="Кадр фильма">
+   </div>
+   <span id="movieEnd"></span>
+   <button id="movieRate" title="Сменить скорость" aria-label="Сменить скорость">1×</button>
+  </div>
+ </div>
+</dialog>
+<dialog id="album" aria-label="Сменщик в игре">
+ <div class="folio">
+  <div class="album-top">
+   <div class="film-label"><svg aria-hidden="true"><use href="#strip"/></svg> <span>КАДРЫ ИЗ ИГРЫ</span> <b>ROBLOX STUDIO</b></div>
+   <button id="detailPhoto" aria-pressed="false" aria-keyshortcuts="Z" aria-label="Увеличить снимок" title="Увеличить или показать целиком (Z)"><svg aria-hidden="true"><use href="#focus"/></svg><span>Крупнее</span></button>
+   <button id="leaveAlbum" title="Вернуться к модели (Esc)" autofocus>К модели <svg aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+  </div>
+  <div class="still">
+   <button id="photo" aria-keyshortcuts="Space"><img id="image" draggable="false" alt=""></button>
+   <button class="backPhoto" id="prevSet" aria-label="Предыдущая сцена" title="Предыдущая сцена (←)"><svg><use href="#next"/></svg></button>
+   <button id="nextSet" aria-label="Следующая сцена" title="Следующая сцена (→)"><svg><use href="#next"/></svg></button>
+  </div>
+  <div class="negative">
+   <div class="film-notes" aria-live="polite">
+    <div><span id="folioCount"></span> <i></i> <span id="folioPlace"></span></div>
+    <h2 id="folioName"></h2>
+   </div>
+   <button id="advance" aria-keyshortcuts="Space" title="Следующий кадр (пробел)"><span></span><svg aria-hidden="true"><use href="#next"/></svg></button>
+   <button id="matchView" title="Открыть соответствующую позу (M)" aria-keyshortcuts="M"><svg aria-hidden="true"><use href="#spin"/></svg><span></span></button>
+  </div>
+  <nav id="proofs" aria-label="Сцены из игры"></nav>
+ </div>
+</dialog>
+<noscript>Для просмотра модели включите JavaScript в браузере.</noscript>
+<script>
+"use strict";
+/*SCENE*/
+</script>
+</body>
+</html>
